@@ -1,16 +1,14 @@
 {
   "MYCHARACTER-CLUE.title": "Clue",
-  "MYCHARACTER-CLUE.description": "Pays for Predict. At the Clue threshold (default 8), if you have not entered Insight this turn, automatically spend 4 Clue to enter Insight.",
+  "MYCHARACTER-CLUE.description": "Pays for Predict. At 8 Clue, automatically enter Insight.",
   "MYCHARACTER-SPIRIT.title": "Spirit",
-  "MYCHARACTER-SPIRIT.description": "Pays for Spiritcraft. At 3 Spirit, you can play Summoning Edict to enter Seance.",
+  "MYCHARACTER-SPIRIT.description": "Pays for Spiritcraft. At 3 Spirit, play Summoning Edict to enter Seance.",
   "MYCHARACTER-PREDICT.title": "Predict",
-  "MYCHARACTER-PREDICT.description": "Spend X Clue to resolve the effect after Predict X on a card; if you do not have enough Clue, it does not trigger and nothing is spent. Example: at 4 Clue, playing Predict 2 spends 2, leaves 2, and resolves the effect. Free Predict still resolves; free Predict from Contingency Plan and Reopen the Case counts X Clue as spent (triggering mutual consumption when X is at least 2).",
+  "MYCHARACTER-PREDICT.description": "Spend X Clue to trigger the effect; if you don't have enough, nothing happens.",
   "MYCHARACTER-SPIRITCRAFT.title": "Spiritcraft",
-  "MYCHARACTER-SPIRITCRAFT.description": "Spend X Spirit to resolve the effect after Spiritcraft X on a card; if you do not have enough Spirit, it does not trigger and nothing is spent. Example: at 4 Spirit, playing Spiritcraft 3 spends 3, leaves 1, and resolves the effect. Free Spiritcraft still resolves. Contingency Plan's free Spiritcraft counts X Spirit as spent (triggering mutual consumption when X is at least 2); free Spiritcraft from Reopen the Case and Seance-generated cards does not count as spending. Seance multiplies only Spirit Barrier and Haunting gained from Spiritcraft by 1.5, rounded down; with Procession of Ghosts, this becomes 2 for that turn. Other values and costs are unchanged.",
+  "MYCHARACTER-SPIRITCRAFT.description": "Spend X Spirit to trigger the effect; if you don't have enough, nothing happens. In Seance, Barrier and Haunting ×1.5.",
   "MYCHARACTER-INSIGHT.title": "Insight",
-  "MYCHARACTER-INSIGHT.description": "At the Clue threshold (default 8), if you have not entered Insight this turn, automatically enter: spend 4 Clue, gain 1 Energy; gain 1 Artifact only if you have none. Insight makes your attacks ignore enemy Block and your Weak; it normally ends at the end of your turn, and Perfect Recreation prevents that. Once per turn.",
+  "MYCHARACTER-INSIGHT.description": "At 8 Clue, enter automatically: spend 4 Clue for 1 Energy; this turn your attacks ignore Block and Weak. Once per turn.",
   "MYCHARACTER-SEANCE.title": "Seance",
-  "MYCHARACTER-SEANCE.description": "On entry, gain 4 Spirit Barrier and choose 1 Spiritcraft card (3 by default; 4 with Spirit Realm Card). It costs 0 Energy this turn, its Spiritcraft costs no Spirit, and it gains Exhaust and Ethereal. Seance multiplies only Spirit Barrier and Haunting gained from Spiritcraft by 1.5, rounded down; with Procession of Ghosts, this becomes 2 for that turn. Once per turn; ends at the end of your turn.",
-  "MYCHARACTER-BEGINNER.title": "First Run",
-  "MYCHARACTER-BEGINNER.description": "Open with Scene Sketch to build Clue; prioritize a card with Predict in your first card reward, then spend Clue on Predict. At 3 Spirit, play Summoning Edict to try Seance. For your first run, focus on the Clue line; you do not need to chase both lines at once."
+  "MYCHARACTER-SEANCE.description": "On entry, gain 4 Barrier and choose a free Spiritcraft card. This turn Barrier and Haunting ×1.5. Once per turn."
 }

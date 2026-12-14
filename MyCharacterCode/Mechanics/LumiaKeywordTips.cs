@@ -35,9 +35,4 @@ public static class LumiaKeywordTips
     public static IHoverTip Seance { get; } = new HoverTip(
         new LocString("static_hover_tips", "MYCHARACTER-SEANCE.title"),
         new LocString("static_hover_tips", "MYCHARACTER-SEANCE.description"));
-
-    /// <summary>【新手路线】：初始基础牌上的第一局玩法提示。</summary>
-    public static IHoverTip Beginner { get; } = new HoverTip(
-        new LocString("static_hover_tips", "MYCHARACTER-BEGINNER.title"),
-        new LocString("static_hover_tips", "MYCHARACTER-BEGINNER.description"));
 }
