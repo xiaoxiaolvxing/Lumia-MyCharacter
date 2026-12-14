@@ -1,0 +1,17 @@
+{
+  "MYCHARACTER-MY_CHARACTER.title": "灵隙侦探：露弥娅",
+  "MYCHARACTER-MY_CHARACTER.shortTitle": "灵隙侦探",
+  "MYCHARACTER-MY_CHARACTER.titleObject": "露弥娅",
+  "MYCHARACTER-MY_CHARACTER.description": "穿梭人界与灵界的古灵精怪少女侦探，主业调查灵异事件，也兼做寻常委托——只是总因年少跳脱少有人光顾。在一次怪谈委托中得知高塔后，她迫不及待地前来探寻未知。",
+  "MYCHARACTER-MY_CHARACTER.pronounObject": "她",
+  "MYCHARACTER-MY_CHARACTER.possessiveAdjective": "她的",
+  "MYCHARACTER-MY_CHARACTER.pronounPossessive": "她的",
+  "MYCHARACTER-MY_CHARACTER.pronounSubject": "她",
+  "MYCHARACTER-MY_CHARACTER.goldMonologue": "这些钱就用来资助调查吧。",
+  "MYCHARACTER-MY_CHARACTER.eventDeathPrevention": "还不行，案件还没有结案！",
+  "MYCHARACTER-MY_CHARACTER.aromaPrinciple": "每条线索都指向某处，哪怕那是座闹鬼的高塔。",
+  "MYCHARACTER-MY_CHARACTER.cardsModifierTitle": "露弥娅的卡牌",
+  "MYCHARACTER-MY_CHARACTER.cardsModifierDescription": "露弥娅的卡牌会出现在奖励和商店中。",
+  "MYCHARACTER-MY_CHARACTER.banter.alive.endTurnPing": "笔记本检查完毕，继续前进。",
+  "MYCHARACTER-MY_CHARACTER.banter.dead.endTurnPing": "案件……还没有结案……"
+}

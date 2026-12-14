@@ -1,0 +1,674 @@
+[
+ {
+  "batch": 0,
+  "name": "SummoningEdict",
+  "rarity": "Basic",
+  "title": "降灵敕令",
+  "file": "SummoningEdict.cs"
+ },
+ {
+  "batch": 1,
+  "name": "BitterCoffee",
+  "rarity": "Common",
+  "title": "苦咖啡提神",
+  "file": "BitterCoffee.cs"
+ },
+ {
+  "batch": 1,
+  "name": "BrightIdea",
+  "rarity": "Common",
+  "title": "灵光一闪",
+  "file": "BrightIdea.cs"
+ },
+ {
+  "batch": 1,
+  "name": "BrightIdeaClueOption",
+  "rarity": "Token",
+  "title": "线索",
+  "file": "BrightIdea.cs"
+ },
+ {
+  "batch": 1,
+  "name": "BrightIdeaSpiritOption",
+  "rarity": "Token",
+  "title": "灵能",
+  "file": "BrightIdea.cs"
+ },
+ {
+  "batch": 1,
+  "name": "CaneStrike",
+  "rarity": "Basic",
+  "title": "手杖敲击",
+  "file": "CaneStrike.cs"
+ },
+ {
+  "batch": 1,
+  "name": "CarelessPursuit",
+  "rarity": "Basic",
+  "title": "冒失追踪",
+  "file": "CarelessPursuit.cs"
+ },
+ {
+  "batch": 1,
+  "name": "CaseFiling",
+  "rarity": "Common",
+  "title": "卷宗归档",
+  "file": "CaseFiling.cs"
+ },
+ {
+  "batch": 1,
+  "name": "CasualMark",
+  "rarity": "Common",
+  "title": "随手记号",
+  "file": "CasualMark.cs"
+ },
+ {
+  "batch": 1,
+  "name": "ChillingWindWard",
+  "rarity": "Common",
+  "title": "阴风护体",
+  "file": "ChillingWindWard.cs"
+ },
+ {
+  "batch": 1,
+  "name": "ClueChain",
+  "rarity": "Common",
+  "title": "线索串联",
+  "file": "ClueChain.cs"
+ },
+ {
+  "batch": 1,
+  "name": "CoatCover",
+  "rarity": "Basic",
+  "title": "风衣急掩",
+  "file": "CoatCover.cs"
+ },
+ {
+  "batch": 1,
+  "name": "CrossExamination",
+  "rarity": "Common",
+  "title": "交叉盘问",
+  "file": "CrossExamination.cs"
+ },
+ {
+  "batch": 2,
+  "name": "BarrierCounter",
+  "rarity": "Uncommon",
+  "title": "灵障反击",
+  "file": "ExtraRareA.cs"
+ },
+ {
+  "batch": 2,
+  "name": "BarrierResonance",
+  "rarity": "Uncommon",
+  "title": "灵障共鸣",
+  "file": "ExtraUncommonA.cs"
+ },
+ {
+  "batch": 2,
+  "name": "BarrierStorm",
+  "rarity": "Rare",
+  "title": "灵障风暴",
+  "file": "ExtraRareA.cs"
+ },
+ {
+  "batch": 2,
+  "name": "DayNightShift",
+  "rarity": "Rare",
+  "title": "昼夜连勤",
+  "file": "ExtraRareB.cs"
+ },
+ {
+  "batch": 2,
+  "name": "DetectivesInstinct",
+  "rarity": "Common",
+  "title": "侦探的直觉",
+  "file": "ExtraCommon.cs"
+ },
+ {
+  "batch": 2,
+  "name": "DualSideEvidence",
+  "rarity": "Uncommon",
+  "title": "双面取证",
+  "file": "ExtraUncommonA.cs"
+ },
+ {
+  "batch": 2,
+  "name": "EquivalentExchange",
+  "rarity": "Rare",
+  "title": "等价交换",
+  "file": "ExtraRareA.cs"
+ },
+ {
+  "batch": 2,
+  "name": "EquivalentExchangeBarrierOption",
+  "rarity": "Token",
+  "title": "灵障 → 灵能",
+  "file": "ExtraRareB.cs"
+ },
+ {
+  "batch": 2,
+  "name": "EquivalentExchangeSpiritOption",
+  "rarity": "Token",
+  "title": "灵能 → 灵障",
+  "file": "ExtraRareB.cs"
+ },
+ {
+  "batch": 2,
+  "name": "EvidenceAssembly",
+  "rarity": "Uncommon",
+  "title": "证物拼接",
+  "file": "ExtraUncommonA.cs"
+ },
+ {
+  "batch": 2,
+  "name": "EvidenceLockdown",
+  "rarity": "Common",
+  "title": "证据封锁",
+  "file": "EvidenceLockdown.cs"
+ },
+ {
+  "batch": 2,
+  "name": "ExorcistBlow",
+  "rarity": "Uncommon",
+  "title": "驱邪重击",
+  "file": "ExorcistBlow.cs"
+ },
+ {
+  "batch": 2,
+  "name": "Faceplant",
+  "rarity": "Common",
+  "title": "平地摔跤",
+  "file": "Faceplant.cs"
+ },
+ {
+  "batch": 2,
+  "name": "FlailingAbout",
+  "rarity": "Common",
+  "title": "手忙脚乱",
+  "file": "FlailingAbout.cs"
+ },
+ {
+  "batch": 2,
+  "name": "FootprintTracing",
+  "rarity": "Common",
+  "title": "足迹拓印",
+  "file": "FootprintTracing.cs"
+ },
+ {
+  "batch": 2,
+  "name": "GhostlyRollCall",
+  "rarity": "Common",
+  "title": "幽冥点名",
+  "file": "GhostlyRollCall.cs"
+ },
+ {
+  "batch": 2,
+  "name": "HauntingShadow",
+  "rarity": "Uncommon",
+  "title": "祟影随行",
+  "file": "ExtraUncommonA.cs"
+ },
+ {
+  "batch": 2,
+  "name": "MediumMarathon",
+  "rarity": "Rare",
+  "title": "通灵马拉松",
+  "file": "ExtraRareB.cs"
+ },
+ {
+  "batch": 2,
+  "name": "NightPatrol",
+  "rarity": "Common",
+  "title": "夜巡小巷",
+  "file": "ExtraCommon.cs"
+ },
+ {
+  "batch": 2,
+  "name": "SpiritDetectiveAgency",
+  "rarity": "Rare",
+  "title": "灵界侦探社",
+  "file": "ExtraRareB.cs"
+ },
+ {
+  "batch": 2,
+  "name": "SpiritTestimony",
+  "rarity": "Common",
+  "title": "灵界口供",
+  "file": "ExtraCommon.cs"
+ },
+ {
+  "batch": 2,
+  "name": "TalismanBandage",
+  "rarity": "Common",
+  "title": "灵符绷带",
+  "file": "ExtraCommon.cs"
+ },
+ {
+  "batch": 2,
+  "name": "WatchCalibration",
+  "rarity": "Common",
+  "title": "怀表校准",
+  "file": "ExtraCommon.cs"
+ },
+ {
+  "batch": 3,
+  "name": "HauntingErosion",
+  "rarity": "Common",
+  "title": "祟气侵蚀",
+  "file": "HauntingErosion.cs"
+ },
+ {
+  "batch": 3,
+  "name": "HypothesisCheck",
+  "rarity": "Uncommon",
+  "title": "假说验证",
+  "file": "HypothesisCheck.cs"
+ },
+ {
+  "batch": 3,
+  "name": "LanternOfShadows",
+  "rarity": "Uncommon",
+  "title": "招魂灯影",
+  "file": "LanternOfShadows.cs"
+ },
+ {
+  "batch": 3,
+  "name": "LogicLoop",
+  "rarity": "Uncommon",
+  "title": "逻辑闭环",
+  "file": "LogicLoop.cs"
+ },
+ {
+  "batch": 3,
+  "name": "MagnifierFocus",
+  "rarity": "Common",
+  "title": "放大镜聚焦",
+  "file": "MagnifierFocus.cs"
+ },
+ {
+  "batch": 3,
+  "name": "OvernightFiles",
+  "rarity": "Uncommon",
+  "title": "通宵档案",
+  "file": "OvernightFiles.cs"
+ },
+ {
+  "batch": 3,
+  "name": "PaperTalismanWard",
+  "rarity": "Common",
+  "title": "纸符结界",
+  "file": "PaperTalismanWard.cs"
+ },
+ {
+  "batch": 3,
+  "name": "ProcessionOfGhosts",
+  "rarity": "Rare",
+  "title": "百鬼开路",
+  "file": "ProcessionOfGhosts.cs"
+ },
+ {
+  "batch": 4,
+  "name": "AllSpiritsReturn",
+  "rarity": "Rare",
+  "title": "万灵归宗",
+  "file": "RareSpiritA.cs"
+ },
+ {
+  "batch": 4,
+  "name": "BarrierBreakingJudgment",
+  "rarity": "Rare",
+  "title": "破障天罚",
+  "file": "RareSpiritB.cs"
+ },
+ {
+  "batch": 4,
+  "name": "DetectivesWhim",
+  "rarity": "Rare",
+  "title": "神探的奇思妙想",
+  "file": "RareFinalA.cs"
+ },
+ {
+  "batch": 4,
+  "name": "DualNature",
+  "rarity": "Rare",
+  "title": "表里双生",
+  "file": "RareSpiritB.cs"
+ },
+ {
+  "batch": 4,
+  "name": "DualWorldSweep",
+  "rarity": "Rare",
+  "title": "双界大搜查",
+  "file": "RareFinalA.cs"
+ },
+ {
+  "batch": 4,
+  "name": "FinaleOfTruthAndTales",
+  "rarity": "Rare",
+  "title": "真相与怪谈的终幕",
+  "file": "RareFinalA.cs"
+ },
+ {
+  "batch": 4,
+  "name": "GhostlyCompany",
+  "rarity": "Rare",
+  "title": "幽冥同行",
+  "file": "RareSpiritA.cs"
+ },
+ {
+  "batch": 4,
+  "name": "HolmesEye",
+  "rarity": "Rare",
+  "title": "福尔摩斯之眼",
+  "file": "RareClueC.cs"
+ },
+ {
+  "batch": 4,
+  "name": "ImmortalSpiritDomain",
+  "rarity": "Rare",
+  "title": "不灭灵域",
+  "file": "RareSpiritA.cs"
+ },
+ {
+  "batch": 4,
+  "name": "IroncladEvidence",
+  "rarity": "Rare",
+  "title": "铁证如山",
+  "file": "RareClueB.cs"
+ },
+ {
+  "batch": 4,
+  "name": "OmniscientDeduction",
+  "rarity": "Rare",
+  "title": "全知推理",
+  "file": "RareClueA.cs"
+ },
+ {
+  "batch": 4,
+  "name": "PerfectRecreation",
+  "rarity": "Rare",
+  "title": "完美重现",
+  "file": "RareClueB.cs"
+ },
+ {
+  "batch": 4,
+  "name": "RummageAround",
+  "rarity": "Common",
+  "title": "翻箱倒柜",
+  "file": "RummageAround.cs"
+ },
+ {
+  "batch": 4,
+  "name": "SceneSketch",
+  "rarity": "Basic",
+  "title": "现场速写",
+  "file": "SceneSketch.cs"
+ },
+ {
+  "batch": 4,
+  "name": "SoleTruth",
+  "rarity": "Rare",
+  "title": "唯一真相",
+  "file": "RareClueA.cs"
+ },
+ {
+  "batch": 4,
+  "name": "SoulCalmingStrike",
+  "rarity": "Common",
+  "title": "镇魂拍击",
+  "file": "SoulCalmingStrike.cs"
+ },
+ {
+  "batch": 4,
+  "name": "SoulLantern",
+  "rarity": "Common",
+  "title": "引魂提灯",
+  "file": "SoulLantern.cs"
+ },
+ {
+  "batch": 4,
+  "name": "SpiritTalismanBolt",
+  "rarity": "Common",
+  "title": "驱灵符弹",
+  "file": "SpiritTalismanBolt.cs"
+ },
+ {
+  "batch": 4,
+  "name": "SuddenTurn",
+  "rarity": "Common",
+  "title": "急转直下",
+  "file": "SuddenTurn.cs"
+ },
+ {
+  "batch": 4,
+  "name": "SuddenTurnClueOption",
+  "rarity": "Token",
+  "title": "线索 → 灵能",
+  "file": "SuddenTurn.cs"
+ },
+ {
+  "batch": 4,
+  "name": "SuddenTurnSpiritOption",
+  "rarity": "Token",
+  "title": "灵能 → 线索",
+  "file": "SuddenTurn.cs"
+ },
+ {
+  "batch": 4,
+  "name": "WatchReversal",
+  "rarity": "Rare",
+  "title": "怀表逆转",
+  "file": "RareSpiritB.cs"
+ },
+ {
+  "batch": 4,
+  "name": "YomiVerdict",
+  "rarity": "Rare",
+  "title": "黄泉敕判",
+  "file": "RareClueC.cs"
+ },
+ {
+  "batch": 5,
+  "name": "AccidentalHit",
+  "rarity": "Uncommon",
+  "title": "歪打正着",
+  "file": "UncommonBridgeA.cs"
+ },
+ {
+  "batch": 5,
+  "name": "Alibi",
+  "rarity": "Uncommon",
+  "title": "不在场证明",
+  "file": "UncommonClueA.cs"
+ },
+ {
+  "batch": 5,
+  "name": "BarrierDetonation",
+  "rarity": "Uncommon",
+  "title": "灵障爆破",
+  "file": "UncommonSpiritD.cs"
+ },
+ {
+  "batch": 5,
+  "name": "BorrowedSummon",
+  "rarity": "Uncommon",
+  "title": "借物招魂",
+  "file": "UncommonSpiritE.cs"
+ },
+ {
+  "batch": 5,
+  "name": "ChainInterrogation",
+  "rarity": "Uncommon",
+  "title": "连环质询",
+  "file": "UncommonClueC.cs"
+ },
+ {
+  "batch": 5,
+  "name": "ClosingArgument",
+  "rarity": "Uncommon",
+  "title": "结案陈词",
+  "file": "UncommonClueD.cs"
+ },
+ {
+  "batch": 5,
+  "name": "ClumsyAssistant",
+  "rarity": "Uncommon",
+  "title": "迷糊助手",
+  "file": "UncommonBridgeB.cs"
+ },
+ {
+  "batch": 5,
+  "name": "ContingencyPlan",
+  "rarity": "Uncommon",
+  "title": "紧急预案",
+  "file": "UncommonSpiritE.cs"
+ },
+ {
+  "batch": 5,
+  "name": "DeadAngleSnipe",
+  "rarity": "Uncommon",
+  "title": "死角狙击",
+  "file": "UncommonClueA.cs"
+ },
+ {
+  "batch": 5,
+  "name": "DeathWarrant",
+  "rarity": "Uncommon",
+  "title": "索命催告",
+  "file": "UncommonSpiritB.cs"
+ },
+ {
+  "batch": 5,
+  "name": "DualWorldEcho",
+  "rarity": "Uncommon",
+  "title": "双界回响",
+  "file": "UncommonBridgeA.cs"
+ },
+ {
+  "batch": 5,
+  "name": "FlawInsight",
+  "rarity": "Uncommon",
+  "title": "破绽洞悉",
+  "file": "UncommonClueB.cs"
+ },
+ {
+  "batch": 5,
+  "name": "FollowTheThread",
+  "rarity": "Uncommon",
+  "title": "顺藤摸瓜",
+  "file": "UncommonClueB.cs"
+ },
+ {
+  "batch": 5,
+  "name": "GhostStoryColumn",
+  "rarity": "Uncommon",
+  "title": "怪谈专栏",
+  "file": "UncommonSpiritE.cs"
+ },
+ {
+  "batch": 5,
+  "name": "GrudgeResonance",
+  "rarity": "Uncommon",
+  "title": "怨念共振",
+  "file": "UncommonSpiritC.cs"
+ },
+ {
+  "batch": 5,
+  "name": "GutGuess",
+  "rarity": "Uncommon",
+  "title": "直觉盲猜",
+  "file": "UncommonBridgeB.cs"
+ },
+ {
+  "batch": 5,
+  "name": "InterleavedWorlds",
+  "rarity": "Uncommon",
+  "title": "表里交错",
+  "file": "UncommonBridgeB.cs"
+ },
+ {
+  "batch": 5,
+  "name": "MediumConstitution",
+  "rarity": "Uncommon",
+  "title": "通灵体质",
+  "file": "UncommonSpiritD.cs"
+ },
+ {
+  "batch": 5,
+  "name": "RecreateScene",
+  "rarity": "Uncommon",
+  "title": "重现现场",
+  "file": "UncommonClueC.cs"
+ },
+ {
+  "batch": 5,
+  "name": "RiftStealth",
+  "rarity": "Uncommon",
+  "title": "夹缝潜行",
+  "file": "UncommonSpiritE.cs"
+ },
+ {
+  "batch": 5,
+  "name": "SealedRoomBreaker",
+  "rarity": "Uncommon",
+  "title": "密室拆解",
+  "file": "UncommonClueD.cs"
+ },
+ {
+  "batch": 5,
+  "name": "ShikigamiGuard",
+  "rarity": "Uncommon",
+  "title": "式神护法",
+  "file": "UncommonSpiritC.cs"
+ },
+ {
+  "batch": 5,
+  "name": "SoulBarrierStack",
+  "rarity": "Uncommon",
+  "title": "魂障叠甲",
+  "file": "UncommonSpiritB.cs"
+ },
+ {
+  "batch": 5,
+  "name": "SpiritLinkedSlashes",
+  "rarity": "Uncommon",
+  "title": "附灵连斩",
+  "file": "UncommonSpiritA.cs"
+ },
+ {
+  "batch": 5,
+  "name": "SpiritRealmDetour",
+  "rarity": "Uncommon",
+  "title": "幽界借道",
+  "file": "UncommonSpiritA.cs"
+ },
+ {
+  "batch": 5,
+  "name": "SpiritSightEvidence",
+  "rarity": "Uncommon",
+  "title": "灵视取证",
+  "file": "UncommonSpiritE.cs"
+ },
+ {
+  "batch": 5,
+  "name": "SpiritVeinSurge",
+  "rarity": "Uncommon",
+  "title": "灵脉喷涌",
+  "file": "UncommonSpiritC.cs"
+ },
+ {
+  "batch": 5,
+  "name": "ThoughtSpiritMessage",
+  "rarity": "Common",
+  "title": "念灵传话",
+  "file": "ThoughtSpiritMessage.cs"
+ },
+ {
+  "batch": 5,
+  "name": "TrueCulprit",
+  "rarity": "Common",
+  "title": "真凶指认",
+  "file": "TrueCulprit.cs"
+ }
+]

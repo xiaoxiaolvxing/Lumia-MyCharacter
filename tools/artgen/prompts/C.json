@@ -1,0 +1,195 @@
+{
+  "batch": "C",
+  "generated_at": "2026-12-08T22:00:00+08:00",
+  "items": [
+    {
+      "slug": "haunting_power",
+      "name": "灵祟",
+      "positive": "single bold central motif of a menacing dark purple-black spectral wisp flame curling tightly around a glowing violet core, front view, top-left lighting, stark high-contrast silhouette with eerie magenta-violet rim glow designed for 64x64 small icon readability, isolated on a clean muted dark slate background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, human character, cute smiling face, cluttered wisps",
+      "notes": "最高优先级核心负面状态（灵祟）。采用单一高对比紫黑怨灵火焰旋涡+品红紫亮边，确保在深色背景下仍能 64x64 一眼辨认出被诅咒/缠身的压迫感。"
+    },
+    {
+      "slug": "insight_power",
+      "name": "明察",
+      "positive": "single bold central motif of a radiant wide-open warm amber-gold eye centered inside a simplified brass magnifying glass lens ring casting crisp golden light rays, front view, top-left lighting, high-contrast clean emblem designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, human face, eyelashes clutter, realistic eyeball veins",
+      "notes": "最高优先级核心姿态（明察）。将“睁开之眼”与“放大镜聚焦金光”融合为一个简洁徽记，呼应线索主色暖橙金(#e79b73)与《破绽洞悉》卡图意象。"
+    },
+    {
+      "slug": "seance_power",
+      "name": "降灵",
+      "positive": "single bold central motif of a luminous pale cyan-blue spirit portal arch surrounded by a glowing spectral aura ring with one bright ghostly flame spark in the center, front view, top-left lighting, crisp high-contrast silhouette designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, human silhouette, architectural scenery, intricate runes",
+      "notes": "最高优先级核心姿态（降灵）。用极简幽蓝灵界门扉+光环单主形体区分于《明察》的暖橙金眼，与灵能浅蓝主色(#91c6dc)保持绝对一致。"
+    },
+    {
+      "slug": "spirit_barrier_power",
+      "name": "灵障",
+      "positive": "single bold central motif of a hexagonal translucent cyan-white spirit shield stamped cleanly with one simplified glowing paper talisman seal at its center, 3/4 side view, top-left lighting, crisp luminous edges designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, human arm, shattered glass, unreadable calligraphy",
+      "notes": "最高优先级核心防御状态（灵障）。采用青白色六边形光盾+中央单一符纸徽记，轮廓方正硬朗，与《纸符结界》《灵障共鸣》的六边形青白盾牌视觉统一。"
+    },
+    {
+      "slug": "case_files_power",
+      "name": "通宵档案",
+      "positive": "single bold central motif of a thick neat stack of warm tan-amber detective case file folders tied with a glowing golden ribbon and one crimson wax seal, 3/4 side view, top-left lighting, chunky simplified shapes designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, human character, desk lamp, scattered loose papers",
+      "notes": "对应《通宵档案》能力，保留“堆叠黄色卷宗”这一核心静物符号，去掉人物与桌景，放大红章与金丝带以增强 64x64 辨识度。"
+    },
+    {
+      "slug": "ghost_story_column_power",
+      "name": "怪谈专栏",
+      "positive": "single bold central motif of a neatly folded warm newsprint-beige tabloid paper crossed diagonally by one glowing indigo-and-gold feather quill pen, front view, top-left lighting, clean graphic shapes designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, readable newspaper print, flying paper swarm, city rooftop",
+      "notes": "对应《怪谈专栏》能力，浓缩为“折叠新闻纸+羽毛笔”单组合体，避免出现小字印刷细节，在 64x64 下依然清晰。"
+    },
+    {
+      "slug": "perfect_recreation_power",
+      "name": "完美重现",
+      "positive": "single bold central motif of a simplified golden brass pocket watch encircled by one bright reverse-looping rewind arrow halo, front view, top-left lighting, iconic high-contrast silhouette designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, clock numerals, tiny gears, raindrops",
+      "notes": "对应《完美重现》卡图中的金色怀表与光环意象，加上醒目的倒转弧形箭头突出“推演/重现”机制。"
+    },
+    {
+      "slug": "spirit_detective_agency_power",
+      "name": "灵界侦探社",
+      "positive": "single bold central motif of a hanging carved dark-wood detective agency signboard plaque inlaid with a glowing golden brass magnifier crest, front view, top-left lighting, sturdy simplified silhouette designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, street building, kanji lettering, rain",
+      "notes": "对应《灵界侦探社》卡图的招牌核心元素，把文字招牌转化为“挂牌+发光金徽章”无文字图形，防止小尺寸文字糊成一团。"
+    },
+    {
+      "slug": "spirit_replay_power",
+      "name": "重放",
+      "positive": "single bold central motif of a glowing circular double-arrow replay emblem with a sharp cyan-blue outer loop and overlapping warm-gold echo afterimage trail, front view, top-left lighting, crisp geometric silhouette designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, modern media play button, metallic bevels, scattered sparks",
+      "notes": "攻击额外打出的状态图标，以“双影循环箭头”为唯一主体，蓝金双色重影直接传达“再来一次”的灵力重放感。"
+    },
+    {
+      "slug": "logic_loop_power",
+      "name": "逻辑闭环",
+      "positive": "single bold central motif of a closed twisting golden brass Mobius loop fused seamlessly with chunky clockwork gear teeth along its rim, 3/4 side view, top-left lighting, clean geometric infinity silhouette designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, tiny watch screws, cane silhouettes, intricate filigree",
+      "notes": "直接复用《逻辑闭环》卡图的“黄铜齿轮莫比乌斯环”主视觉，简化齿轮齿数以保证 64x64 下扭转轮廓清晰。"
+    },
+    {
+      "slug": "dual_nature_power",
+      "name": "表里双生",
+      "positive": "single bold central motif of a symmetrical split circular taiji-style emblem divided cleanly into luminous warm gold-orange on the left half and deep starry indigo-cyan on the right half, front view, top-left lighting, stark high-contrast emblem designed for 64x64 small icon readability, isolated on a clean dark slate background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, human character, rose window background, ornate border",
+      "notes": "对应《表里双生》双姿态共存，用明察的暖金橙与降灵的深靛青蓝对半分裂太极徽记体现“表里双生”，彻底移除露弥娅人物与教堂背景。"
+    },
+    {
+      "slug": "dual_world_echo_power",
+      "name": "双界回响",
+      "positive": "single bold central motif of concentric glowing water-ripple rings mirroring a warm brass pendulum weight above and a pale cyan spirit bell below along a vertical axis, front view, top-left lighting, clean symmetrical symbol designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, autumn leaves, office room, complex ripples",
+      "notes": "提取《双界回响》卡图的“钟摆+风铃+水洼波纹对称”核心意象，压缩为上下倒影单标志。"
+    },
+    {
+      "slug": "barrier_counter_power",
+      "name": "灵障反击",
+      "positive": "single bold central motif of a cracked hexagonal cyan-white shield plate bursting forward with one sharp glowing teal counterattack spike arrow piercing outward, 3/4 side view, top-left lighting, dynamic high-contrast silhouette designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, monster claw, shattered tiny splinters, multiple arrows",
+      "notes": "在《灵障》同款青白六边形护盾基础上增加裂纹与一道突出的反击尖刺箭头，形成清晰的“护盾反伤”派生识别。"
+    },
+    {
+      "slug": "bitter_coffee_power",
+      "name": "苦咖啡提神",
+      "positive": "single bold central motif of a glossy dark-indigo porcelain espresso cup filled with rich black coffee and one thick curling ribbon of warm golden steam rising above, 3/4 side view, top-left lighting, clean cozy silhouette designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, human character, sugar cube wrappers, cafe table",
+      "notes": "提取《苦咖啡提神》卡图的“深瓷浓缩咖啡杯”意象，去掉露弥娅人物与糖纸堆，用金色热气与深瓷杯形成高对比。"
+    },
+    {
+      "slug": "clumsy_assistant_power",
+      "name": "迷糊助手",
+      "positive": "single bold central motif of one chubby round translucent pale-blue marshmallow spirit wisp mascot with simple dot eyes wearing an oversized crooked dark-indigo detective peaked cap and waving stubby wispy arms in cute panic, 3/4 side view, top-left lighting, non-human blob ghost symbol designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, human character, anime girl, human face",
+      "notes": "对应《迷糊助手》卡图中的戴歪侦探帽小念灵，严格限定为单一 Q 版半透明圆滚小灵体符号（非人类），突出歪帽与慌张小短手。"
+    },
+    {
+      "slug": "detectives_whim_power",
+      "name": "神探的奇思妙想",
+      "positive": "single bold central motif of a glowing warm-gold glass lightbulb housing a bright starburst question-mark filament inside, front view, top-left lighting, bright crisp silhouette designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, workshop machinery, marbles, multiple lightbulbs",
+      "notes": "将奇思妙想随机触发概念高度凝练为“发光灯泡+金色问号星芒”单一符号，辨识度高且与侦探主题契合。"
+    },
+    {
+      "slug": "footprint_tracing_power",
+      "name": "足迹拓印",
+      "positive": "single bold central motif of one glowing dual-tone footprint emblem split cleanly between a warm amber-orange boot heel and a luminous pale-cyan spectral paw toe print, front view, top-left lighting, clean high-contrast silhouette designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, forensic brush, cobblestone floor, trail of many footprints",
+      "notes": "直接承接《足迹拓印》卡图的“人界暖色鞋印+灵界幽蓝灵足印”双色对比，聚焦为单枚大脚印图标。"
+    },
+    {
+      "slug": "haunting_shadow_power",
+      "name": "祟影随行",
+      "positive": "single bold central motif of a dark violet-black winged spectral spirit moth silhouette outlined with eerie glowing pale-purple shadow wisps, front view, top-left lighting, sharp symmetrical silhouette designed for 64x64 small icon readability, isolated on a clean muted dark slate background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, cemetery tombstones, moth swarm, tiny scroll text",
+      "notes": "呼应《祟影随行》卡图的“紫蛾传信”与《灵祟》紫黑色系，用单只紫黑灵蛾+淡紫亮边保证 64x64 下锐利可见。"
+    },
+    {
+      "slug": "immortal_spirit_domain_power",
+      "name": "不灭灵域",
+      "positive": "single bold central motif of a luminous pale-violet crescent moon hovering gracefully above a clean translucent crystal barrier dome arc, front view, top-left lighting, serene high-contrast silhouette designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, lotus pond, falling snow, courtyard buildings",
+      "notes": "对应《不灭灵域》卡图的“低悬紫月+晶体保护穹顶”视觉元素，去掉雪夜庭院景深，保留月牙与穹顶几何轮廓。"
+    },
+    {
+      "slug": "medium_constitution_power",
+      "name": "通灵体质",
+      "positive": "single bold central motif of an abstract faceless translucent pale-blue spirit-aura emblem encircled by a single floating golden-rimmed paper talisman halo ring, front view, top-left lighting, minimalist glowing icon silhouette designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, human character, anime girl, human face",
+      "notes": "严格避开人物绘画要求：采用无面部的极简发光幽蓝灵气徽记+漂浮符环表达“通灵体质”，绝不出现露弥娅形象。"
+    },
+    {
+      "slug": "medium_marathon_power",
+      "name": "通灵马拉松",
+      "positive": "single bold central motif of a tilted glowing cyan-and-gold spirit energy-drink can blasting diagonally forward with bold crisp speed-streak trails, 3/4 side view, top-left lighting, energetic dynamic silhouette designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, human runner, shrine gate, brand label text",
+      "notes": "呼应《通灵马拉松》卡图中口袋飞出的能量饮料罐趣味梗，以单一飞驰罐装灵能+流光尾迹传达“持久冲刺续航”。"
+    },
+    {
+      "slug": "all_spirits_return_power",
+      "name": "万灵归宗",
+      "positive": "single bold central motif of a tight swirling vortex of glowing pale-blue and warm-gold spirit wisp orbs converging inward into one bright radiant core, front view, top-left lighting, unified centripetal silhouette designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, human character, palanquin, tiny cluttered sparks",
+      "notes": "大招《万灵归宗》能力图标，保留“众灵汇聚中心”的高能量旋涡感，控制光团数量与粗度以防 64x64 糊成噪点。"
+    },
+    {
+      "slug": "agency_strength_power",
+      "name": "临时力量",
+      "positive": "single bold central motif of an upright clenched armored-glove fist emblem radiating warm golden spirit aura with one crisp brass detective star badge at the wrist, front view, top-left lighting, unified strength-buff silhouette designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, extra fingers, human arm, realistic skin",
+      "notes": "统一力量增益模板（侦探社衍生）：垂直握拳轮廓 + 暖金灵光 + 腕部侦探星徽，与 exorcist_blow_strength_power 同族但可微弱区分。"
+    },
+    {
+      "slug": "exorcist_blow_strength_power",
+      "name": "临时力量",
+      "positive": "single bold central motif of an upright clenched fist emblem wrapped neatly with a bold vermilion-and-white exorcism paper talisman strip radiating warm golden aura, front view, top-left lighting, unified strength-buff silhouette matching agency strength power designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, extra fingers, human arm, realistic skin",
+      "notes": "统一力量增益模板（驱邪重击衍生）：保持与 agency_strength_power 相同的直立金光握拳剪影，仅以缠绕的红白除灵符纸条作主题区分。"
+    },
+    {
+      "slug": "paper_talisman_dexterity_power",
+      "name": "临时敏捷",
+      "positive": "single bold central motif of a sleek upward-sweeping wing emblem crafted from glowing cyan-blue folded paper talisman strips with crisp ascending motion chevrons, 3/4 side view, top-left lighting, unified agility-buff silhouette designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, human character, realistic bird feathers, unreadable talisman text",
+      "notes": "统一敏捷属性模板：青蓝符纸折翼 + 上扬箭纹，在颜色（青蓝）与动势（斜上飞翼）上与力量（暖金直立拳）形成直观属性区分。"
+    },
+    {
+      "slug": "shikigami_guard_power",
+      "name": "式神护法",
+      "positive": "single bold central motif of one plump puffy white marshmallow spirit guardian blob shaped like a folded paper shikigami with fierce determined slit eyes and glowing cyan-gold protective aura, front view, top-left lighting, bold chibi guardian symbol designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, human character, black arrows, moss steps",
+      "notes": "呼应《式神护法》卡图“鼓成大白团子怒目挡箭”的萌系反差威严感，简化为单一白纸式神/小灵团子守护符号。"
+    },
+    {
+      "slug": "temporary_strength_down_power",
+      "name": "力量下降",
+      "positive": "single bold central motif of a cracked dull violet-grey clenched fist emblem sinking downward paired with one sharp bold downward-pointing debuff arrow, front view, top-left lighting, unified strength-debuff silhouette matching the strength fist family designed for 64x64 small icon readability, isolated on a clean deep indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, extra fingers, warm gold glow, upward arrow",
+      "notes": "统一属性减益模板：沿用力量拳头剪影家族，但改用紫灰裂纹哑光色调+下沉姿态+向下箭头，玩家 0.1 秒即可识别为“力量下降”。"
+    }
+  ]
+}

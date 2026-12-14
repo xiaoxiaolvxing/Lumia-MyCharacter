@@ -1,0 +1,14 @@
+{
+  "MYCHARACTER-CLUE.title": "线索",
+  "MYCHARACTER-CLUE.description": "调查过程中收集到的证据。",
+  "MYCHARACTER-SPIRIT.title": "灵能",
+  "MYCHARACTER-SPIRIT.description": "从灵界借来的力量。",
+  "MYCHARACTER-PREDICT.title": "推演",
+  "MYCHARACTER-PREDICT.description": "若当前【线索】不少于 X，则消耗 X 点【线索】并结算其后的效果；若不足，则不消耗也不结算。",
+  "MYCHARACTER-SPIRITCRAFT.title": "灵术",
+  "MYCHARACTER-SPIRITCRAFT.description": "若当前【灵能】不少于 X，则消耗 X 点【灵能】并结算其后的效果；若不足，则不消耗也不结算。处于【降灵】时，灵术的数值效果提升至 1.5 倍（消耗的点数不变）。",
+  "MYCHARACTER-INSIGHT.title": "明察",
+  "MYCHARACTER-INSIGHT.description": "线索达到门槛（默认 8 点）时自动进入：消耗 4 点线索，获得 1 点能量与 1 层人工制品。每回合限一次。",
+  "MYCHARACTER-SEANCE.title": "降灵",
+  "MYCHARACTER-SEANCE.description": "灵术效果提升至 1.5 倍；进入时获得三选一灵术衍生牌（0 费免灵能）。每回合限一次。"
+}

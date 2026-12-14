@@ -1,0 +1,20 @@
+{
+  "batch": "A",
+  "generated_at": "2026-12-08T22:08:00+08:00",
+  "items": [
+    {
+      "slug": "resource_clue",
+      "name": "线索",
+      "positive": "A single ornate antique brass handheld magnifying glass in front 3/4 view, lit from top-left with a crisp top-left key light, inside the clear glass lens floats a bright glowing warm orange (#e79b73) orb of clue light with a delicate golden-orange swirling thread wisp casting amber highlights along the brass bezel, strong simple silhouette readable at small UI scale against a dark indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, character, human hand, dark muddy lens",
+      "notes": "战斗界面常驻资源图标（线索，主色 #e79b73 暖橙）。采用发光黄铜放大镜+镜片内暖橙线索光点的简洁剪影，确保 128×128 及战局缩小显示时一眼辨识，并为批次 E 转化卡图提供一致造型语言。"
+    },
+    {
+      "slug": "resource_spirit",
+      "name": "灵能",
+      "positive": "A single floating semi-translucent ghostly pale blue (#91c6dc) teardrop spirit flame wisp in front 3/4 view, lit from top-left with a soft top-left key light, glowing icy-cyan luminous core fading into ethereal pale-blue flame edges with a gentle curling upward tail and two tiny floating blue light motes, clean bold silhouette readable at small UI scale against a dark indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, character, face, harsh red fire",
+      "notes": "战斗界面常驻资源图标（灵能，主色 #91c6dc 浅蓝）。采用半透明幽蓝色小灵焰的凝练单一主体，避免人脸或过多碎焰，保证小尺寸可读并与批次 E 造型一致。"
+    }
+  ]
+}

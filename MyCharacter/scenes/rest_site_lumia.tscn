@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Texture2D" path="res://MyCharacter/images/charui/lumia_rest_site.png" id="1_sprite"]
+
+[node name="LumiaRestSite" type="Sprite2D"]
+texture = ExtResource("1_sprite")

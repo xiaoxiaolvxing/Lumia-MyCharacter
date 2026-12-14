@@ -1,0 +1,14 @@
+{
+  "MYCHARACTER-CLUE.title": "Clue",
+  "MYCHARACTER-CLUE.description": "Evidence gathered during the investigation.",
+  "MYCHARACTER-SPIRIT.title": "Spirit",
+  "MYCHARACTER-SPIRIT.description": "Power borrowed from the spirit realm.",
+  "MYCHARACTER-PREDICT.title": "Predict",
+  "MYCHARACTER-PREDICT.description": "If you have at least X Clue, spend X Clue and resolve the effect that follows. Otherwise, spend nothing and resolve nothing.",
+  "MYCHARACTER-SPIRITCRAFT.title": "Spiritcraft",
+  "MYCHARACTER-SPIRITCRAFT.description": "If you have at least X Spirit, spend X Spirit and resolve the effect that follows. Otherwise, spend nothing and resolve nothing. While in Seance, Spiritcraft values are multiplied by 1.5 (the Spirit cost is not).",
+  "MYCHARACTER-INSIGHT.title": "Insight",
+  "MYCHARACTER-INSIGHT.description": "At the Clue threshold (default 8), enter automatically: spend 4 Clue, gain 1 Energy and 1 Artifact. Once per turn.",
+  "MYCHARACTER-SEANCE.title": "Seance",
+  "MYCHARACTER-SEANCE.description": "Spiritcraft values are multiplied by 1.5; entering grants a choice of 1 of 3 Spiritcraft cards (0 cost, free of Spirit). Once per turn."
+}

@@ -1,0 +1,29 @@
+{
+  "name": "露弥娅 / Lumia（灵隙侦探）",
+  "_comment": "角色立绘（char 命令）专用配置。anchor/style/prompt 只用于生成 art/raw/character.png 与选人立绘，不再拼进卡图。",
+  "_cards_comment": "卡图只用 quality_base（每张必加）+ manual_anchor（仅 tag 含「含人物」）。下面的 anchor / style / composition / ref_instruction 只服务 char 命令出角色立绘，禁止进入任何卡牌提示词。",
+  "quality_base": "masterpiece, best quality, 2D game card illustration, strong storytelling composition, distinctive visual silhouette, no text, no watermark, no card frame, wide-shot composition with generous headroom, the main subject fully inside the frame with clear breathing room on all four sides, subject occupies no more than 70% of the canvas, no extreme close-up, nothing cut off by the edges, visible environment around the subject,",
+  "manual_anchor": "Lumia (petite lively teen girl detective, white hair with pale-blue inner streaks, side ponytail, heterochromia eyes one bright cyan and one glowing violet, crooked detective peaked cap pinned with a paper talisman ribbon, ivory-white and dark-indigo two-tone short detective capelet, white shirt with red necktie, navy pleated skirt, mismatched black-and-white fingerless gloves)",
+  "manual_negative": "lowres, bad anatomy, bad hands, extra digits, missing fingers, blurry, watermark, text, signature, UI frame, card border, realistic photo, 3d render, mature woman, overly tall, repetitive standing pose, generic dungeon stone background",
+  "anchor": "Lumia, petite teenage girl detective, white hair with faint pale-blue inner streaks, heterochromia eyes (one bright cyan blue eye, one glowing violet eye), side ponytail with asymmetric bangs, small crooked detective peaked cap with a paper talisman ribbon pinned on it, cropped two-tone detective trench capelet (ivory white outside, dark indigo lining), collared white shirt, loose red necktie, high-waisted pleated navy miniskirt, fingerless black-and-white mismatched gloves, thigh-high socks, cute lace-up ankle boots, an antique double-sided brass pocket watch clipped at her waist (one face with stopped clock hands, the other engraved with glowing spirit runes), holding a glowing antique magnifying glass and an open detective notebook with floating glowing spirit runes, two tiny cute translucent floating spirit wisps",
+  "_style_comment": "画风锚：90 张图风格不漂移的关键。原设定是「哥特推理 + 东方灵异，深蓝暖金对比」，此处保留其色彩与质感语义并译回英文。",
+  "style": "gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, commercial card illustration quality, crisp clean lineart, vibrant lighting",
+  "prompt": "masterpiece, best quality, anime style, game character standing portrait, full body, solo,\n1girl, petite teenage girl, youthful and lively, mischievous confident smile, winking,\nwhite hair with faint pale-blue inner streaks, heterochromia eyes (one bright cyan blue eye, one glowing violet eye), side ponytail with asymmetric bangs,\nmodern cute detective outfit with subtle occult elements,\nsmall crooked detective peaked cap with a paper talisman ribbon pinned on it,\ncropped two-tone detective trench capelet (ivory white outside, dark indigo lining),\ncollared white shirt, loose red necktie, high-waisted pleated navy miniskirt,\nfingerless black-and-white mismatched gloves, thigh-high socks, cute lace-up ankle boots,\nan antique double-sided brass pocket watch clipped at her waist, one face with stopped clock hands, the other engraved with glowing spirit runes,\nholding a glowing antique magnifying glass in one hand, an open detective notebook with floating glowing spirit runes in the other hand,\ntwo tiny cute translucent floating spirit wisps hovering beside her,\ndynamic energetic pose, clean simple background, crisp lineart, vibrant lighting",
+  "_turnaround_comment": "三视图提示词。这是第 2 步的产物，也是后面 90 张卡图的参考图来源。留空则自动用 anchor+style 拼装。",
+  "turnaround_prompt": "",
+  "size": "1520x2000",
+  "aspect": "3:4",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, missing fingers, blurry, watermark, text, signature, UI frame, card border, realistic photo, 3d render, mature woman, overly tall, dull colors",
+  "composition": "anime TCG card illustration, Slay the Spire style dynamic composition, horizontal card art framing, subject occupying about 60% of frame, centered slightly right, leave margin for card frame cropping, simple background that does not steal focus",
+  "_ref_comment": "有参考图时追加到卡图提示词末尾的指令，明确要求保持角色特征不变",
+  "ref_instruction": "Keep the character's face, hairstyle, white hair with pale-blue inner streaks, heterochromia eyes (cyan and violet), crooked detective peaked cap with talisman ribbon, two-tone ivory-and-indigo capelet, red necktie, navy pleated miniskirt, mismatched black-and-white fingerless gloves, thigh-high socks, lace-up ankle boots, and the double-sided brass pocket watch EXACTLY identical to the reference image. Only change pose, action, scene and composition.",
+  "charui": {
+    "_comment": "角色 UI 图的输出文件名，默认与模板一致，改了就要同步改 MyCharacter.cs 里的路径",
+    "select": "char_select_char_name.png",
+    "locked": "char_select_char_name_locked.png",
+    "icon": "character_icon_char_name.png",
+    "marker": "map_marker_char_name.png",
+    "energy_big": "big_energy.png",
+    "energy_text": "text_energy.png"
+  }
+}

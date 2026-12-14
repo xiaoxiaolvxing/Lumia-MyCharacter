@@ -1,0 +1,22 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="VideoStream" path="res://MyCharacter/images/charui/select_bg_video.ogv" id="1_video"]
+
+[node name="CharSelectBgMyCharacter" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Video" type="VideoStreamPlayer" parent="."]
+layout_mode = 0
+offset_left = 469.091
+offset_top = 127.273
+offset_right = 2214.545
+offset_bottom = 1109.091
+stream = ExtResource("1_video")
+autoplay = true
+loop = true
+expand = true

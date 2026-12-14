@@ -1,0 +1,34 @@
+{
+  "batch": "D",
+  "generated_at": "2026-12-08T22:08:00+08:00",
+  "items": [
+    {
+      "slug": "clue_revealing_water",
+      "name": "线索显影水",
+      "positive": "An apothecary round clear glass flask sealed with a simple natural cork stopper in front 3/4 view, lit from top-left with a crisp top-left key light, filled with sparkling translucent pale lemon-yellow glowing liquid resembling fizzy lemon soda with rising effervescent bubbles, faint neon-yellow luminescence and two tiny glowing footprint sparkles drifting right above the glass shoulder, simple dark indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, plastic bottle, opaque container, character",
+      "notes": "普通稀有度药水：朴素圆底玻璃瓶+木塞，呼应风味文案中的柠檬汽水淡黄发光气泡液体与照亮隐形脚印的效果。"
+    },
+    {
+      "slug": "concentrated_spirit_dew",
+      "name": "浓缩灵能露",
+      "positive": "A compact teardrop-shaped clear glass vial with a dark cork stopper and simple twine around the neck in front 3/4 view, lit from top-left with a crisp top-left key light, filled with vibrant luminous ghostly pale-blue (#91c6dc) condensed dew shimmering with glowing bubbles and delicate crackling pale-blue static aura wisps hugging the glass surface, simple dark indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, plastic bottle, opaque container, character",
+      "notes": "普通稀有度药水：简洁水滴形玻璃瓶，盛装带气泡的幽蓝发光浓缩灵液，周围带微弱静电灵光呼应「噼里啪啦」的风味文案。"
+    },
+    {
+      "slug": "seance_incense_pill",
+      "name": "降灵香丸",
+      "positive": "A single occult spherical herbal incense pill resting inside a small brass-rimmed porcelain saucer in front 3/4 view, lit from top-left with a crisp top-left key light, dark indigo-violet incense pill accented with a delicate gold-leaf band and a small bitten crack along one side, curling vivid amethyst-purple spirit smoke rising from the fissure, simple dark indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, plastic container, human mouth, character",
+      "notes": "罕见稀有度药水：金边托盘上的咬裂香丸，裂缝冒出幽界紫烟，体现罕见级东方灵异质感与风味文案。"
+    },
+    {
+      "slug": "truth_elixir",
+      "name": "真相秘药",
+      "positive": "An ornate faceted crystal elixir bottle with filigree antique gold neck collar, twin brass crescent reliefs, and a jewel-topped stopper in front 3/4 view, lit from top-left with a crisp top-left key light, holding a radiant dual-layered translucent elixir with sparkling warm amber-gold fizz on the upper layer and swirling mystical violet-purple luminescence on the lower layer, crisp specular highlights on cut glass against a simple dark indigo background, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, plastic bottle, opaque container, plain undecorated jar",
+      "notes": "稀有药水（最华丽）：雕花刻面水晶瓶身配金丝饰边与宝石瓶塞，金紫双层发光秘药象征同时进入明察（表）与降灵（里）。"
+    }
+  ]
+}

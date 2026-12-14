@@ -1,0 +1,14 @@
+﻿{
+  "id": "MyCharacter",
+  "name": "露弥娅（Lumia）- 灵隙侦探",
+  "author": "獨自旅行",
+  "description": "灵隙侦探露弥娅的角色模组。原创机制：线索推演、降灵、灵障与先古卡。",
+  "version": "v1.0.0",
+  "min_game_version": "0.114.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [
+    {"id": "BaseLib", "min_version": "3.4.9"}
+  ],
+  "affects_gameplay": true
+}

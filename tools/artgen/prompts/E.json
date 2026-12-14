@@ -1,0 +1,48 @@
+{
+  "batch": "E",
+  "generated_at": "2026-12-08T22:08:00+08:00",
+  "items": [
+    {
+      "slug": "bright_idea_clue_option",
+      "name": "线索",
+      "positive": "Symbolic horizontal card illustration in front 3/4 view, lit from top-left with a crisp top-left key light, featuring a single glowing antique brass handheld magnifying glass centered against a dark indigo background, inside the clear glass lens floats a bright warm orange (#e79b73) orb of clue light with swirling golden-orange wisps radiating a subtle sunburst halo behind the lens, matching the exact Batch A clue icon design, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, character, human, complex scene",
+      "notes": "《灵光一闪》选择「获得线索」选项牌：严格延续批次 A 线索图标（发光黄铜放大镜+暖橙 #e79b73 光点）的简洁符号化构图，无人物与复杂背景。"
+    },
+    {
+      "slug": "bright_idea_spirit_option",
+      "name": "灵能",
+      "positive": "Symbolic horizontal card illustration in front 3/4 view, lit from top-left with a soft top-left key light, featuring a single floating semi-translucent ghostly pale blue (#91c6dc) teardrop spirit flame wisp centered against a dark indigo background, bright icy-cyan luminous core with two tiny rising blue motes radiating a subtle ethereal halo behind the flame, matching the exact Batch A spirit icon design, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, character, human, complex scene",
+      "notes": "《灵光一闪》选择「获得灵能」选项牌：严格延续批次 A 灵能图标（半透明幽蓝 #91c6dc 小灵焰）的简洁符号化构图，便于选择界面瞬时辨识。"
+    },
+    {
+      "slug": "sudden_turn_clue_option",
+      "name": "线索 → 灵能",
+      "positive": "Symbolic horizontal card illustration in front 3/4 view, lit from top-left with a crisp top-left key light, clean left-to-right conversion diagram against a dark indigo background: on the left, a glowing antique brass magnifying glass holding a warm orange (#e79b73) clue orb inside its lens; in the center, a bold luminous gold-to-cyan arrow pointing right; on the right, a floating semi-translucent ghostly pale blue (#91c6dc) teardrop spirit flame wisp, matching the exact Batch A icon silhouettes, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, character, human, complex scene",
+      "notes": "《急转直下》选项牌（线索 → 灵能）：左为批次 A 同款发光放大镜+暖橙光点，中为转化箭头，右为批次 A 同款幽蓝小灵焰。"
+    },
+    {
+      "slug": "sudden_turn_spirit_option",
+      "name": "灵能 → 线索",
+      "positive": "Symbolic horizontal card illustration in front 3/4 view, lit from top-left with a crisp top-left key light, clean left-to-right conversion diagram against a dark indigo background: on the left, a floating semi-translucent ghostly pale blue (#91c6dc) teardrop spirit flame wisp; in the center, a bold luminous cyan-to-gold arrow pointing right; on the right, a glowing antique brass magnifying glass holding a warm orange (#e79b73) clue orb inside its lens, matching the exact Batch A icon silhouettes, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, character, human, complex scene",
+      "notes": "《急转直下》选项牌（灵能 → 线索）：左为批次 A 同款幽蓝小灵焰，中为转化箭头，右为批次 A 同款发光放大镜+暖橙光点。"
+    },
+    {
+      "slug": "equivalent_exchange_barrier_option",
+      "name": "灵障 → 灵能",
+      "positive": "Symbolic horizontal card illustration in front 3/4 view, lit from top-left with a crisp top-left key light, clean left-to-right conversion diagram against a dark indigo background: on the left, a semi-translucent cyan-white (#c8f0ee) occult paper-talisman barrier shield with subtle eastern seal border; in the center, a bold luminous pale-cyan-to-blue arrow pointing right; on the right, a floating semi-translucent ghostly pale blue (#91c6dc) teardrop spirit flame wisp matching Batch A, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, character, human, complex scene",
+      "notes": "《等价交换》选项牌（灵障 → 灵能）：左为青白色符纸护盾（灵障），中为转化箭头，右为批次 A 同款幽蓝小灵焰。"
+    },
+    {
+      "slug": "equivalent_exchange_spirit_option",
+      "name": "灵能 → 灵障",
+      "positive": "Symbolic horizontal card illustration in front 3/4 view, lit from top-left with a crisp top-left key light, clean left-to-right conversion diagram against a dark indigo background: on the left, a floating semi-translucent ghostly pale blue (#91c6dc) teardrop spirit flame wisp matching Batch A; in the center, a bold luminous blue-to-pale-cyan arrow pointing right; on the right, a semi-translucent cyan-white (#c8f0ee) occult paper-talisman barrier shield with subtle eastern seal border, masterpiece, best quality, 2D game icon, centered composition, clean silhouette, readable at small size, thick outlines, flat shading, simple background, no text, no watermark, no frame, gothic detective mystery blended with eastern occult folklore, deep indigo and warm gold contrasting palette, cel shading with painterly depth, soft rim light, subtle film grain, crisp clean lineart, vibrant lighting",
+      "negative": "lowres, bad anatomy, blurry, watermark, text, signature, UI frame, realistic photo, 3d render, complex background, multiple objects, cluttered composition, tiny details, character, human, complex scene",
+      "notes": "《等价交换》选项牌（灵能 → 灵障）：左为批次 A 同款幽蓝小灵焰，中为转化箭头，右为青白色符纸护盾（灵障）。"
+    }
+  ]
+}

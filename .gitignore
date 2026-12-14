@@ -1,0 +1,44 @@
+# Godot 4+
+.godot/
+.nomedia
+
+
+# godot-spine extension
+bin/
+
+# C# project cache files
+Properties/
+packages/
+
+# C# project local settins
+Directory.Build.props
+
+# Visual Studio
+.vs/
+
+# Rider
+.idea/
+*.sln.DotSettings.user
+
+# 生图工具：本地 key 与原始出图不入库
+tools/artgen/config.json
+tools/artgen/art/
+__pycache__/
+*.pyc
+
+# 构建输出与发布产物（dist 由 Release/工坊上传承载，不进 git）
+mods/
+dist/
+publish/
+
+# 会话本地数据与临时生图原图
+.agents/
+.workbuddy/
+.dotnet-cli-home/
+*.miora
+_gen_*.png
+_gen_*.png.import
+*.png.import.tmp
+
+# 压缩脚本的输出日志
+*.log
