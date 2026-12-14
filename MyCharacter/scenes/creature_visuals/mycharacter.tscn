@@ -14,7 +14,7 @@ anchors_preset = 0
 [node name="Visuals" type="AnimatedSprite2D" parent="."]
 unique_name_in_owner = true
 position = Vector2(5, -159.1)
-scale = Vector2(1.04, 1.04)
+scale = Vector2(0.52, 0.52)
 sprite_frames = ExtResource("2_frames")
 animation = &"idle"
 autoplay = "idle"
