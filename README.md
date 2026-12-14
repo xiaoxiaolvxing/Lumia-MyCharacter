@@ -21,14 +21,14 @@
 </p>
 
 > [!IMPORTANT]
-> **【低技术力制作】本人仅提供提示词与指令，剩下全靠 AI 神力。**
+> **v1.1.0 平衡与文案更新已发布。** 本次调整尚待更多实战反馈，欢迎在 Issue 中报告卡牌表现与边界情况。
 > 非官方粉丝作品，与 Mega Crit 无关。仅适用于 public-beta 测试分支（实测 v0.115.0），必须安装最新版 [BaseLib](https://github.com/Alchyr/BaseLib-StS2)（by Alchyr）。
 
 ## 内容一览
 
 | 类别 | 数量 | 说明 |
 | --- | --- | --- |
-| 卡牌 | **98 张** | 含 2 张先古卡（百灵听令 / 翻案），全部配备自定义卡图 |
+| 卡牌 | **92 张可打出 + 6 个 Token 选项** | 90 张常规牌、2 张先古替换牌（百灵听令 / 翻案）与 6 个选择用 Token，共 98 个可本地化模型；全部配备自定义卡图 |
 | 遗物 | **14 件** | 含初始遗物「双面怀表」 |
 | 事件 | **5 个** | 委托、无头骑士假案等原创事件 |
 | 药水 | **4 种** | 真相灵药等原创药水 |
@@ -41,7 +41,15 @@
 | **线索（推演）** | 战斗中累积线索，满足门槛触发卡牌的推演效果 |
 | **明察** | 战斗内叠查明察次数，强化多项卡牌与能力 |
 | **降灵 / 灵术** | 消耗灵能进入降灵姿态；灵术的灵障与灵祟获得量 ×1.5，《百鬼开路》×2（倍率只作用于灵障/灵祟获得量） |
+| **免费效果** | 《紧急预案》《翻案》的免费推演/灵术仍按标示费用计入消费互生；降灵衍生牌的免费灵术不计消耗 |
 | **先古卡** | 《百灵听令》《翻案》与古老牙齿 / 尘土之书遗物联动 |
+
+## v1.1.0 更新
+
+- **平衡调整**：《铁证如山》伤害与格挡最多计 5 点线索；《福尔摩斯之眼》抽牌改为 2/3；《神探的奇思妙想》每回合最多重定向 2 次；《双界大搜查》每击灵祟/灵障改为 3/4 与 2/3。
+- **触发与边界**：《万灵归宗》改为降灵中首次成功灵术后触发；《灵障反击》每次敌方攻击最多触发一次；修复《昼夜连勤》《镇魂拍击》《苦咖啡提神》等结算问题。
+- **文案与提示**：全套卡牌升级前后中英文说明精简，同步修正关键词与能力提示。
+- **完整改动**：见 [v1.1.0 Release](https://github.com/xiaoxiaolvxing/Lumia-MyCharacter/releases/tag/v1.1.0)。
 
 ## 截图预览
 
@@ -55,7 +63,7 @@
 
 1. **切分支**：Steam 库右键《Slay the Spire 2》→ 属性 → 测试版 → 选择 `public-beta`
 2. **订阅**：[创意工坊页面](https://steamcommunity.com/sharedfiles/filedetails/?id=3856047939) 订阅本 Mod 与最新版 BaseLib
-3. **手动安装**（可选）：从 [Release](https://github.com/xiaoxiaolvxing/Lumia-MyCharacter/releases/latest) 下载 `MyCharacter_v1.0.0.zip`，解压后把 `MyCharacter` 文件夹放入游戏目录 `mods/`
+3. **手动安装**（可选）：从 [Release](https://github.com/xiaoxiaolvxing/Lumia-MyCharacter/releases/latest) 下载 `MyCharacter_v1.1.0.zip`，解压到游戏目录 `mods/MyCharacter/`（压缩包内为 `.dll`、`.pck`、`.json` 三个文件）
 4. **卸载**：先结束或放弃使用本 Mod 的存档，再移除文件夹
 
 > [!WARNING]
@@ -89,8 +97,9 @@ dotnet publish ./MyCharacter.csproj -c Release
 
 **Lumia, the Spirit Detective** — a character mod for Slay the Spire 2. A quirky young detective who takes cases from both the mortal world and the spirit realm, rushing off to explore the Spire the moment she learns of it.
 
-- **98 cards** (incl. 2 Ancient cards), **14 relics**, **5 events**, **4 potions**, all with custom art
-- **Mechanics**: Clues (Deduction) / Insight / Seance & Spiritcraft (Barrier & Wisp gains ×1.5, ×2 with Baigui Kaiju) / Ancient card synergies
+- **92 playable cards + 6 choice Tokens** (98 localizable models total), **14 relics**, **5 events**, **4 potions**, all with custom art
+- **Mechanics**: Clue & Predict / Insight / Seance & Spiritcraft (Barrier and Haunting gains ×1.5, ×2 with Procession of Ghosts) / Ancient card synergies
+- **v1.1.0**: balance pass, bilingual text cleanup, and Spiritcraft/stance fixes — see the [release notes](https://github.com/xiaoxiaolvxing/Lumia-MyCharacter/releases/tag/v1.1.0)
 - **Requires**: the `public-beta` branch (tested on v0.115.0) and the latest [BaseLib](https://github.com/Alchyr/BaseLib-StS2) by Alchyr
-- **Install**: subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856047939), or grab the zip from [Releases](https://github.com/xiaoxiaolvxing/Lumia-MyCharacter/releases/latest) and extract into the game's `mods/` folder (the Download ZIP button gives you source code, not the mod)
+- **Install**: subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856047939), or grab the zip from [Releases](https://github.com/xiaoxiaolvxing/Lumia-MyCharacter/releases/latest) and extract it into `mods/MyCharacter/` (the zip contains the `.dll`, `.pck`, and `.json` files; the Download ZIP button on the repo gives you source code, not the mod)
 - Unofficial fan work, not affiliated with Mega Crit. Art, writing and code were AI-assisted.

@@ -26,8 +26,7 @@ public sealed class BarrierDetonation() : MyCharacterCard(1, CardType.Attack, Ca
             {
                 var player = card.Owner;
                 var barrier = player.Creature.GetPower<SpiritBarrierPower>()?.Amount ?? 0;
-                var spiritcraftReady = MyCharacterMechanics.SpiritAmount(player) >= 3
-                    || LumiaCombatState.TryGet(player)?.FreeNextPredictOrSpiritcraft == true;
+                var spiritcraftReady = MyCharacterMechanics.SpiritcraftReadyForDisplay(card, 3);
                 var pending = spiritcraftReady
                     ? MyCharacterMechanics.ScaleSpiritcraft(player, card.DynamicVars["Barrier"].IntValue)
                     : 0;
@@ -36,7 +35,7 @@ public sealed class BarrierDetonation() : MyCharacterCard(1, CardType.Attack, Ca
         new DynamicVar("Barrier", 5),
         // 灵术段获得的灵障显示缩放值（降灵中 ×1.5）。
         new SpiritcraftScaledVar("ScaledBarrier", "Barrier",
-            card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card.Owner, 3))
+            card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card, 3))
     ];
 
     public override List<(string, string)> Localization => LocManager.Instance.Language switch

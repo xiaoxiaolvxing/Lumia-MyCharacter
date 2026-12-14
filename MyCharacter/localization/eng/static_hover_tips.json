@@ -4,11 +4,11 @@
   "MYCHARACTER-SPIRIT.title": "Spirit",
   "MYCHARACTER-SPIRIT.description": "Power borrowed from the spirit realm.",
   "MYCHARACTER-PREDICT.title": "Predict",
-  "MYCHARACTER-PREDICT.description": "If you have at least X Clue, spend X Clue and resolve the effect that follows. Otherwise, spend nothing and resolve nothing.",
+  "MYCHARACTER-PREDICT.description": "Ordinary Predict requires at least X Clue: spend X and resolve the effect; otherwise, it does not trigger. Free Predict still resolves. Contingency Plan and Reopen the Case count X Clue as spent when Predict is free (triggering mutual consumption when X is at least 2).",
   "MYCHARACTER-SPIRITCRAFT.title": "Spiritcraft",
-  "MYCHARACTER-SPIRITCRAFT.description": "If you have at least X Spirit, spend X Spirit and resolve the effect that follows. Otherwise, spend nothing and resolve nothing. While in Seance, Spiritcraft values are multiplied by 1.5 (the Spirit cost is not).",
+  "MYCHARACTER-SPIRITCRAFT.description": "If you have at least X Spirit, spend X and resolve the effect; otherwise, it does not trigger. Free Spiritcraft still resolves. Contingency Plan's free Spiritcraft counts X Spirit as spent (triggering mutual consumption when X is at least 2); Seance-generated cards' free Spiritcraft does not count as spending Spirit and does not trigger mutual consumption. Seance multiplies only Spirit Barrier and Haunting gained from Spiritcraft by 1.5, rounded down; with Procession of Ghosts, this becomes 2 for that turn. Other values and costs are unchanged.",
   "MYCHARACTER-INSIGHT.title": "Insight",
-  "MYCHARACTER-INSIGHT.description": "At the Clue threshold (default 8), enter automatically: spend 4 Clue, gain 1 Energy and 1 Artifact. Once per turn.",
+  "MYCHARACTER-INSIGHT.description": "When you reach the Clue threshold (default 8), automatically enter Insight if you have not entered it this turn: spend 4 Clue and gain 1 Energy; gain 1 Artifact only if you have none. Insight normally ends at the end of your turn; Perfect Recreation prevents this. Once per turn.",
   "MYCHARACTER-SEANCE.title": "Seance",
-  "MYCHARACTER-SEANCE.description": "Spiritcraft values are multiplied by 1.5; entering grants a choice of 1 of 3 Spiritcraft cards (0 cost, free of Spirit). Once per turn."
+  "MYCHARACTER-SEANCE.description": "Seance multiplies only Spirit Barrier and Haunting gained from Spiritcraft by 1.5, rounded down; with Procession of Ghosts, this becomes 2 for that turn. On entry, gain 4 Spirit Barrier and choose 1 Spiritcraft card from the offered candidates (3 by default, or 4 with Spirit Realm Card). The chosen card costs 0 Energy this turn, its Spiritcraft costs no Spirit, and it gains Exhaust and Ethereal. Once per turn; ends at the end of your turn."
 }

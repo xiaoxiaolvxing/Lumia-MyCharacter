@@ -26,11 +26,11 @@ public sealed class SoleTruth() : MyCharacterCard(2, CardType.Attack, CardRarity
     {
         "zhs" => new CardLoc(
             "唯一真相",
-            "造成 {Damage:diff()} 点伤害。若处于明察，基础伤害改为 {InsightDamage:diff()} 点，且若击杀目标则获得 2 点能量与 4 点线索。推演 3：本回合你的攻击伤害翻倍。",
+            "造成 {Damage:diff()} 点伤害。处于明察时改为造成 {InsightDamage:diff()} 点；若击杀目标，获得 2 点能量和 4 点线索。推演 3：本回合后续攻击伤害翻倍。",
             ("flavor", "“迷雾散尽之后，留在原地的就是无可辩驳的唯一真相！”")),
         _ => new CardLoc(
             "Sole Truth",
-            "Deal {Damage:diff()} damage. If in Insight, deal {InsightDamage:diff()} base damage instead, and if this kills the target gain 2 Energy and 4 Clue. Predict 3: Double your Attack damage this turn.",
+            "Deal {Damage:diff()} damage. While in Insight, deal {InsightDamage:diff()} instead; if this kills, gain 2 Energy and 4 Clue. Predict 3: Double your Attack damage for the rest of this turn.",
             ("flavor", "\"When the fog clears, what remains is the one truth that cannot be argued.\""))
     };
 
@@ -95,11 +95,11 @@ public sealed class OmniscientDeduction : MyCharacterCard
     {
         "zhs" => new CardLoc(
             "全知推理",
-            "获得 {Clue:diff()} 点线索，并使本回合内所有推演 X 触发的效果结算 2 次（仅结算两次效果，不重复扣费）。消耗。",
+            "获得 {Clue:diff()} 点线索。本回合推演效果结算两次（消耗只支付一次）。消耗。",
             ("flavor", "脑海里的齿轮咔哒咔哒转成残影，连敌人三步之后的呼吸都被算准了。")),
         _ => new CardLoc(
             "Omniscient Deduction",
-            "Gain {Clue:diff()} Clue. All Predict X effects resolve twice this turn (the effect resolves twice, the cost is paid only once). Exhaust.",
+            "Gain {Clue:diff()} Clue. Your Predict effects resolve twice this turn (pay each cost only once). Exhaust.",
             ("flavor", "The gears in her head spin into a blur, down to the enemy's third breath from now."))
     };
 

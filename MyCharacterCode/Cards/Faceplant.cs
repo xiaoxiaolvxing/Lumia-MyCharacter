@@ -10,7 +10,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace MyCharacter.MyCharacterCode.Cards;
 
 /// <summary>
-/// #27 平地摔跤：获得 8 (11) 点格挡，随机弃 1 张牌，抽 1 (2) 张牌。
+/// #27 平地摔跤：获得 8 (11) 点格挡，随机弃 1 张手牌，抽 1 (2) 张牌。
 /// </summary>
 public sealed class Faceplant() : MyCharacterCard(1, CardType.Skill, CardRarity.Common, TargetType.Self)
 {
@@ -24,11 +24,11 @@ public sealed class Faceplant() : MyCharacterCard(1, CardType.Skill, CardRarity.
     {
         "zhs" => new CardLoc(
             "平地摔跤",
-            "获得 {Block:diff()} 点格挡，随机弃 1 张牌，抽 {Cards:diff()} 张牌。",
+            "获得 {Block:diff()} 点格挡，随机弃 1 张手牌，抽 {Cards:diff()} 张牌。",
             ("flavor", "那一跤摔得极为标准，恰好躲过了头顶飞过去的大砍刀。")),
         _ => new CardLoc(
             "Faceplant",
-            "Gain {Block:diff()} Block. Discard a random card. Draw {Cards:diff()} cards.",
+            "Gain {Block:diff()} Block. Discard a random card from your hand. Draw {Cards:diff()} cards.",
             ("flavor", "A textbook fall, timed perfectly to dodge the cleaver overhead."))
     };
 

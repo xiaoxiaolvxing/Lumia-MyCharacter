@@ -4,11 +4,11 @@
   "MYCHARACTER-SPIRIT.title": "灵能",
   "MYCHARACTER-SPIRIT.description": "从灵界借来的力量。",
   "MYCHARACTER-PREDICT.title": "推演",
-  "MYCHARACTER-PREDICT.description": "若当前【线索】不少于 X，则消耗 X 点【线索】并结算其后的效果；若不足，则不消耗也不结算。",
+  "MYCHARACTER-PREDICT.description": "普通推演要求当前【线索】不少于 X；消耗 X 点并结算后续效果，不足时不触发。免费推演仍结算；《紧急预案》和《翻案》的免费推演视为消耗 X 点线索（X≥2 时触发消费互生）。",
   "MYCHARACTER-SPIRITCRAFT.title": "灵术",
-  "MYCHARACTER-SPIRITCRAFT.description": "若当前【灵能】不少于 X，则消耗 X 点【灵能】并结算其后的效果；若不足，则不消耗也不结算。处于【降灵】时，灵术的数值效果提升至 1.5 倍（消耗的点数不变）。",
+  "MYCHARACTER-SPIRITCRAFT.description": "当前【灵能】不少于 X 时，消耗 X 点并结算后续效果；不足时不触发。免费灵术仍可结算；《紧急预案》的免费灵术视为消耗 X 点（X≥2 时触发消费互生），降灵生成衍生牌的免费灵术不计消耗且不触发消费互生。降灵仅将灵术获得的【灵障】与【灵祟】提升至 1.5 倍并向下取整；《百鬼开路》生效时，本回合改为 2 倍。其他数值与消耗不变。",
   "MYCHARACTER-INSIGHT.title": "明察",
-  "MYCHARACTER-INSIGHT.description": "线索达到门槛（默认 8 点）时自动进入：消耗 4 点线索，获得 1 点能量与 1 层人工制品。每回合限一次。",
+  "MYCHARACTER-INSIGHT.description": "线索达到门槛（默认 8 点）且本回合尚未进入明察时，自动进入：消耗 4 点线索并获得 1 点能量；仅在没有人工制品时获得 1 层。通常于玩家回合结束时退出；《完美重现》可阻止退出。每回合限一次。",
   "MYCHARACTER-SEANCE.title": "降灵",
-  "MYCHARACTER-SEANCE.description": "灵术效果提升至 1.5 倍；进入时获得三选一灵术衍生牌（0 费免灵能）。每回合限一次。"
+  "MYCHARACTER-SEANCE.description": "降灵仅将灵术获得的【灵障】与【灵祟】提升至 1.5 倍并向下取整；《百鬼开路》生效时，本回合改为 2 倍。进入时获得 4 层灵障，并从候选牌中选择 1 张灵术衍生牌（默认 3 张；持有《灵界名片》时为 4 张）。所选牌本回合能量费为 0，触发灵术时免除灵能消耗，并获得消耗与虚无。每回合限进入一次；玩家回合结束时退出。"
 }

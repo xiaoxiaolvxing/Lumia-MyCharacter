@@ -27,7 +27,7 @@ public sealed class BarrierBreakingJudgment() : MyCharacterCard(2, CardType.Atta
         new CalculatedDamageVar(ValueProp.Move).WithMultiplier(
             (card, target) =>
             {
-                if (!MyCharacterMechanics.SpiritcraftReadyForDisplay(card.Owner, 4))
+                if (!MyCharacterMechanics.SpiritcraftReadyForDisplay(card, 4))
                 {
                     return 0m;
                 }
@@ -49,11 +49,11 @@ public sealed class BarrierBreakingJudgment() : MyCharacterCard(2, CardType.Atta
     {
         "zhs" => new CardLoc(
             "破障天罚",
-            "对所有敌人造成 {CalculationBase:diff()} 点伤害。灵术 4：再对每名敌人额外造成等同于其当前灵祟层数 {IfUpgraded:show:1.5|1} 倍的伤害（卡面数字按灵祟最高的敌人预览总伤，结算后再检查灵祟即死）。",
+            "对所有敌人造成 {CalculationBase:diff()} 点伤害。灵术 4：对每名敌人额外造成等同于其灵祟层数的伤害{IfUpgraded:show:（升级后按 1.5 倍计算，向下取整）|}。全部伤害结算后，若敌人生命值不高于其灵祟层数，则即死；卡面按灵祟最高的敌人预览总伤。", 
             ("flavor", "攒了整整一记事本的怨气账单，今天连本带利一起结清！")),
         _ => new CardLoc(
             "Barrier-Breaking Judgment",
-            "Deal {CalculationBase:diff()} damage to ALL enemies. Spiritcraft 4: Deal additional damage to each enemy equal to {IfUpgraded:show:1.5|1}× its Haunting (the card number previews the total for the highest-Haunting enemy, then check Haunting death).",
+            "Deal {CalculationBase:diff()} damage to ALL enemies. Spiritcraft 4: Deal additional damage to each enemy equal to its Haunting{IfUpgraded:show: multiplied by 1.5, rounded down|}. After all damage resolves, kill any enemy whose HP is no greater than its Haunting. The card preview uses the enemy with the most Haunting.",
             ("flavor", "A whole notebook of grudges, settled today with interest."))
     };
 
@@ -118,11 +118,11 @@ public sealed class DualNature() : MyCharacterCard(2, CardType.Power, CardRarity
     {
         "zhs" => new CardLoc(
             "表里双生",
-            "解除明察与降灵的互斥：若在一种姿态中触发或进入另一种姿态，不再顶掉旧姿态，而是同时保有两者的全部常驻效果（回合结束时常规姿态仍按各自规则退出）。",
+            "明察与降灵可以共存；进入一种姿态时，不会移除另一种。两种姿态仍按各自规则结束。",
             ("flavor", "左眼看穿人界诡计，右眼号令幽冥百鬼——这才是真正的“灵隙侦探”！")),
         _ => new CardLoc(
             "Dual Nature",
-            "Insight and Seance no longer exclude each other: entering one while in the other no longer removes the old stance, and you keep both sets of passive effects (each stance still exits by its own rule at end of turn).",
+            "Insight and Seance can coexist. Entering one no longer removes the other; each stance still ends by its normal rule.",
             ("flavor", "One eye sees through mortal tricks, the other commands a hundred ghosts. That is a true Rift Detective."))
     };
 
@@ -140,8 +140,7 @@ public sealed class DualNature() : MyCharacterCard(2, CardType.Power, CardRarity
 }
 
 /// <summary>
-/// #72 怀表逆转：使你当前的【线索】与【灵能】数量全部翻倍，然后抽 2 (3) 张牌。
-/// 升级后额外：获得 1 点能量。消耗。
+/// #72 怀表逆转：使你当前的【线索】与【灵能】数量全部翻倍，然后抽 2 张牌。升级后额外获得 1 点能量。消耗。
 /// （翻倍后若【线索】>= 6 且未处于【明察】，照常触发进入【明察】。）
 /// </summary>
 public sealed class WatchReversal : MyCharacterCard
@@ -158,11 +157,11 @@ public sealed class WatchReversal : MyCharacterCard
     {
         "zhs" => new CardLoc(
             "怀表逆转",
-            "使你当前的线索与灵能数量全部翻倍，然后抽 {Cards:diff()} 张牌。{IfUpgraded:show:获得 1 点能量。|}消耗。",
+            "将当前线索和灵能翻倍，然后抽 2 张牌。{IfUpgraded:show:获得 1 点能量。|}消耗。",
             ("flavor", "把双面怀表的发条一口气拧到底，连时间都得听她指挥倒着走。")),
         _ => new CardLoc(
             "Watch Reversal",
-            "Double your current Clue and Spirit, then draw {Cards:diff()} cards. {IfUpgraded:show:Gain 1 Energy.|}Exhaust.",
+            "Double your current Clue and Spirit, then draw 2 cards. {IfUpgraded:show:Gain 1 Energy.|}Exhaust.",
             ("flavor", "Wind the watch all the way and even time runs backwards on her orders."))
     };
 
@@ -196,5 +195,4 @@ public sealed class WatchReversal : MyCharacterCard
         }
     }
 
-    protected override void OnUpgrade() => DynamicVars.Cards.UpgradeValueBy(1);
 }

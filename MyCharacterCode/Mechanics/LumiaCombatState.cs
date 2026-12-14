@@ -67,6 +67,9 @@ public sealed class LumiaCombatState
     /// <summary>本回合是否已进入过【降灵】（2026-12-13 削弱：每回合限进入一次）。</summary>
     public bool SeanceEnteredThisTurn { get; set; }
 
+    /// <summary>《万灵归宗》：本回合首次成功灵术已触发全体灵祟。</summary>
+    public bool AllSpiritsReturnTriggeredThisTurn { get; set; }
+
     /// <summary>《双界回响》：本回合还能触发几次抽牌。</summary>
     public int EchoDrawRemaining { get; set; }
 
@@ -124,6 +127,7 @@ public sealed class LumiaCombatState
         PerfectRecreationEnergyUsedThisTurn = false;
         InsightEnteredThisTurn = false;
         SeanceEnteredThisTurn = false;
+        AllSpiritsReturnTriggeredThisTurn = false;
         StancesUnrestrictedThisTurn = false;
         EchoDrawRemaining = 0;
         BarrierAbsorbedThisTurn = false;

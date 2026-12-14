@@ -28,11 +28,11 @@ public sealed class SoulLantern() : MyCharacterCard(1, CardType.Skill, CardRarit
     {
         "zhs" => new CardLoc(
             "引魂提灯",
-            "获得 {Spirit:diff()} 点灵能，获得 {Block:diff()} 点格挡；抽 1 张牌{IfUpgraded:show:，改为观看抽牌堆顶 2 张牌并选择 1 张置入手牌|}。",
+            "获得 {Spirit:diff()} 点灵能，获得 {Block:diff()} 点格挡；{IfUpgraded:show:若抽牌堆非空，观看牌堆顶最多 2 张牌，并选择 1 张置入手牌（其余牌仍留在牌堆顶）。|抽 1 张牌。}",
             ("flavor", "灯芯里烧的是薄荷味的灵界蜡烛，小幽灵们闻着味儿就全凑过来了。")),
         _ => new CardLoc(
             "Soul Lantern",
-            "Gain {Spirit:diff()} Spirit and {Block:diff()} Block. Draw 1 card{IfUpgraded:show:, instead look at the top 2 cards of your draw pile and put 1 into your hand|}.",
+            "Gain {Spirit:diff()} Spirit and {Block:diff()} Block. {IfUpgraded:show:If your draw pile isn't empty, look at up to 2 cards from its top and put 1 into your hand. The rest remain on top of your draw pile.|Draw 1 card.}",
             ("flavor", "The wick burns a mint-scented spirit candle. Every little ghost comes drifting over."))
     };
 

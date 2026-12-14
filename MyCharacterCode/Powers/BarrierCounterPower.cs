@@ -2,6 +2,7 @@ using BaseLib.Abstracts;
 using MyCharacter.MyCharacterCode.Mechanics;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Commands.Builders;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
@@ -13,11 +14,20 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace MyCharacter.MyCharacterCode.Powers;
 
 /// <summary>
-/// #85《灵障反击》：本回合每当灵障抵消伤害时，对攻击者造成 <see cref="PowerModel.Amount"/> 点伤害
-/// 并施加 <c>Haunting</c> 层【灵祟】。
+/// #85《灵障反击》：持续至敌方回合结束；每次敌方攻击命令中，灵障首次抵消伤害时，
+/// 对攻击者造成 <see cref="PowerModel.Amount"/> 点伤害并施加 <c>Haunting</c> 层【灵祟】。
 /// </summary>
 public sealed class BarrierCounterPower : MyCharacterPower
 {
+    private readonly List<AttackFrame> _attackFrames = new();
+
+    private sealed class AttackFrame(AttackCommand command)
+    {
+        public AttackCommand Command { get; } = command;
+        public Creature Attacker { get; } = command.Attacker!;
+        public HashSet<Creature> AbsorbedAttackers { get; } = new();
+    }
+
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
 
@@ -27,13 +37,41 @@ public sealed class BarrierCounterPower : MyCharacterPower
     {
         "zhs" => new PowerLoc(
             "灵障反击",
-            "本回合每当你的灵障抵消伤害时，对攻击者造成 {Amount} 点伤害并施加 {Haunting} 层灵祟。",
-            "本回合每当你的灵障抵消伤害时，对攻击者造成 {Amount} 点伤害并施加 {Haunting} 层灵祟。"),
+            "持续至敌方回合结束。每次敌方攻击命令中，灵障首次抵消伤害时，对攻击者造成 {Amount} 点伤害并施加 {Haunting} 层灵祟。",
+            "持续至敌方回合结束。每次敌方攻击命令中，灵障首次抵消伤害时，对攻击者造成 {Amount} 点伤害并施加 {Haunting} 层灵祟。"),
         _ => new PowerLoc(
             "Barrier Counter",
-            "This turn, whenever your Spirit Barrier prevents damage, deal {Amount} damage to the attacker and apply {Haunting} Haunting.",
-            "This turn, whenever your Spirit Barrier prevents damage, deal {Amount} damage to the attacker and apply {Haunting} Haunting.")
+            "Until the end of the enemy turn, the first time your Spirit Barrier prevents damage during each enemy attack, deal {Amount} damage to the attacker and apply {Haunting} Haunting.",
+            "Until the end of the enemy turn, the first time your Spirit Barrier prevents damage during each enemy attack, deal {Amount} damage to the attacker and apply {Haunting} Haunting.")
     };
+
+    public override Task BeforeAttack(AttackCommand command)
+    {
+        // Nested counterattacks can run the same hooks before this command finishes; keep a frame per command.
+        _attackFrames.Add(new AttackFrame(command));
+        return Task.CompletedTask;
+    }
+
+    public override async Task AfterAttack(PlayerChoiceContext choiceContext, AttackCommand command)
+    {
+        var index = _attackFrames.FindLastIndex(frame => ReferenceEquals(frame.Command, command));
+        if (index < 0)
+        {
+            return;
+        }
+
+        var frame = _attackFrames[index];
+        _attackFrames.RemoveAt(index);
+        if (frame.Attacker.Side == Owner.Side)
+        {
+            return;
+        }
+
+        foreach (var attacker in frame.AbsorbedAttackers.Where(creature => creature.IsAlive).ToList())
+        {
+            await ResolveCounter(choiceContext, Owner, this, attacker);
+        }
+    }
 
     /// <summary>由 <see cref="SpiritBarrierPower"/> 在抵消伤害后调用。</summary>
     public static async Task OnBarrierAbsorbed(
@@ -47,10 +85,28 @@ public sealed class BarrierCounterPower : MyCharacterPower
             return;
         }
 
-        // 先施加灵祟，再打反伤伤害：反伤伤害是嵌套在敌人攻击结算管线里的
-        // 一次完整伤害流程，若先打伤害、后施加灵祟，施加步骤可能被外层管线
-        // 的收尾干扰；先上灵祟可确保两段效果都稳定落地。
-        // （反伤若直接击杀攻击者，灵祟随死亡自然无效，无副作用。）
+        var frame = power._attackFrames.LastOrDefault(candidate =>
+            candidate.Attacker == attacker && candidate.Attacker.Side != owner.Side);
+        if (frame is not null)
+        {
+            frame.AbsorbedAttackers.Add(attacker);
+            return;
+        }
+
+        await ResolveCounter(choiceContext, owner, power, attacker);
+    }
+
+    private static async Task ResolveCounter(
+        PlayerChoiceContext choiceContext,
+        Creature owner,
+        BarrierCounterPower power,
+        Creature attacker)
+    {
+        if (!attacker.IsAlive)
+        {
+            return;
+        }
+
         await MyCharacterMechanics.ApplyHaunting(
             choiceContext,
             attacker,

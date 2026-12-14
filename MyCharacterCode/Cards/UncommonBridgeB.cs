@@ -14,7 +14,7 @@ namespace MyCharacter.MyCharacterCode.Cards;
 
 /// <summary>
 /// #52 表里交错：造成 9 (12) 点伤害。
-/// 若本回合你曾处于过【明察】，获得 1 (2) 点灵能并立即进入【降灵】；
+/// 若本回合曾进入【明察】，获得 1 (2) 点灵能并立即进入【降灵】；
 /// 若当前处于【降灵】，获得 3 (4) 点线索。
 /// </summary>
 public sealed class InterleavedWorlds() : MyCharacterCard(1, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy)
@@ -30,11 +30,11 @@ public sealed class InterleavedWorlds() : MyCharacterCard(1, CardType.Attack, Ca
     {
         "zhs" => new CardLoc(
             "表里交错",
-            "造成 {Damage:diff()} 点伤害。若本回合你曾处于过明察，获得 {Spirit:diff()} 点灵能并立即进入降灵；若当前处于降灵，获得 {Clue:diff()} 点线索。",
+            "造成 {Damage:diff()} 点伤害。若你本回合曾进入明察，获得 {Spirit:diff()} 点灵能并进入降灵；若此后处于降灵，获得 {Clue:diff()} 点线索。",
             ("flavor", "前脚刚用推理拆穿谎言，后脚就拽着灵界锁链把真身拖了出来。")),
         _ => new CardLoc(
             "Interleaved Worlds",
-            "Deal {Damage:diff()} damage. If you were in Insight this turn, gain {Spirit:diff()} Spirit and enter Seance. If you are in Seance, gain {Clue:diff()} Clue.",
+            "Deal {Damage:diff()} damage. If you entered Insight this turn, gain {Spirit:diff()} Spirit and enter Seance. If you are in Seance after this, gain {Clue:diff()} Clue.",
             ("flavor", "Expose the lie, then drag the real body out by its spirit chain."))
     };
 

@@ -22,7 +22,7 @@ public sealed class ThoughtSpiritMessage() : MyCharacterCard(1, CardType.Attack,
         new DynamicVar("Haunting", 5),
         // 卡面显示灵术段缩放值（降灵中 ×1.5）。
         new SpiritcraftScaledVar("ScaledHaunting", "Haunting",
-            card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card.Owner, 3))
+            card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card, 3))
     ];
 
     public override List<(string, string)> Localization => LocManager.Instance.Language switch

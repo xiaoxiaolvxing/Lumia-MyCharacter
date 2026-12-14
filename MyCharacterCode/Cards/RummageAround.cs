@@ -29,7 +29,7 @@ public sealed class RummageAround() : MyCharacterCard(1, CardType.Skill, CardRar
             ("flavor", "“奇怪，昨晚画好的符纸明明就夹在委托书里面啊……”")),
         _ => new CardLoc(
             "Rummage Around",
-            "Draw {Cards:diff()} cards, then discard a random card. If it was an Attack, gain {SpiritGain:diff()} Spirit. If it was a Skill or Power, gain {ClueGain:diff()} Clue.",
+            "Draw {Cards:diff()} cards, then discard a random card from your hand. If it was an Attack, gain {SpiritGain:diff()} Spirit. If it was a Skill or Power, gain {ClueGain:diff()} Clue.",
             ("flavor", "Strange, I'm sure I put those talismans in the commission folder..."))
     };
 

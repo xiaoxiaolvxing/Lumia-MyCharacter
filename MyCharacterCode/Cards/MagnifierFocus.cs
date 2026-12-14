@@ -28,11 +28,11 @@ public sealed class MagnifierFocus() : MyCharacterCard(1, CardType.Attack, CardR
     {
         "zhs" => new CardLoc(
             "放大镜聚焦",
-            "造成 {Damage:diff()} 点伤害，获得 {Clue:diff()} 点线索；若你处于明察，额外给予目标 {Vulnerable:diff()} 层易伤。",
+            "造成 {Damage:diff()} 点伤害，获得 {Clue:diff()} 点线索；获得线索后，若你处于明察，额外给予目标 {Vulnerable:diff()} 层易伤。",
             ("flavor", "不仅能看清指纹，太阳大的时候还能顺便把怨灵的衣角烤焦。")),
         _ => new CardLoc(
             "Magnifier Focus",
-            "Deal {Damage:diff()} damage and gain {Clue:diff()} Clue. If you are in Insight, also apply {Vulnerable:diff()} Vulnerable.",
+            "Deal {Damage:diff()} damage and gain {Clue:diff()} Clue. After gaining Clue, if you are in Insight, also apply {Vulnerable:diff()} Vulnerable.",
             ("flavor", "Great for fingerprints. On a sunny day, also great for singeing a spirit's hem."))
     };
 

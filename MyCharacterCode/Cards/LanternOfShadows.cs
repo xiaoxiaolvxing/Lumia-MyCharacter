@@ -24,7 +24,7 @@ public sealed class LanternOfShadows() : MyCharacterCard(1, CardType.Skill, Card
         new DynamicVar("Haunting", 9),
         // 卡面显示灵术段缩放值（降灵中 ×1.5）。
         new SpiritcraftScaledVar("ScaledHaunting", "Haunting",
-            card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card.Owner, 4))
+            card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card, 4))
     ];
 
     public override List<(string, string)> Localization => LocManager.Instance.Language switch

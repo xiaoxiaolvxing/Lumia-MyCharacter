@@ -13,8 +13,8 @@ namespace MyCharacter.MyCharacterCode.Cards;
 
 /// <summary>
 /// #28 假说验证：获得 1 (2) 点【线索】。
-/// 推演 2：随机将 1 张本职业普通或罕见牌加入手牌，使其本回合费用变为 0 并附带【消耗】。
-/// 升级后：改为从 3 张本职业牌中选 1 张。
+/// 推演 2（按打出前的线索判定）：随机将 1 张本职业普通或罕见牌加入手牌，使其本回合费用变为 0 并附带【消耗】。
+/// 升级后：改为从 3 张本职业普通或罕见牌中选 1 张。
 /// </summary>
 public sealed class HypothesisCheck() : MyCharacterCard(0, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
 {
@@ -24,11 +24,11 @@ public sealed class HypothesisCheck() : MyCharacterCard(0, CardType.Skill, CardR
     {
         "zhs" => new CardLoc(
             "假说验证",
-            "获得 {Clue:diff()} 点线索。推演 2：随机将 1 张本职业普通或罕见牌加入手牌，使其本回合费用变为 0 并附带消耗。{IfUpgraded:show:升级后：改为从 3 张本职业牌中选 1 张。|}",
+            "获得 {Clue:diff()} 点线索。推演 2（按打出前的线索判定）：{IfUpgraded:show:从 3 张本职业普通或罕见牌中选 1 张加入手牌|随机将 1 张本职业普通或罕见牌加入手牌}，使其本回合费用变为 0 并附带消耗。",
             ("flavor", "“就算逻辑不通，试试不就知道行不行了吗！”")),
         _ => new CardLoc(
             "Hypothesis Check",
-            "Gain {Clue:diff()} Clue. Predict 2: Add a random Common or Uncommon character card to your hand. It costs 0 this turn and gains Exhaust. {IfUpgraded:show:Upgraded: choose 1 of 3 character cards instead.|}",
+            "Gain {Clue:diff()} Clue. Predict 2 (checked using your Clue before this card is played): {IfUpgraded:show:Choose 1 of 3 Common or Uncommon character cards to add to your hand|Add a random Common or Uncommon character card to your hand}. It costs 0 this turn and gains Exhaust.",
             ("flavor", "Even if the logic is shaky, we can just test it!"))
     };
 

@@ -26,12 +26,12 @@ public sealed class MediumMarathonPower : MyCharacterPower
     {
         "zhs" => new PowerLoc(
             "通灵马拉松",
-            "每回合开始时，获得 2 点灵能。灵术 3（不含这 2 点）：获得 6 (8) 层灵障并抽 1 张牌，不足则跳过。",
-            "每回合开始时，获得 2 点灵能。灵术 3（不含这 2 点）：获得 6 (8) 层灵障并抽 1 张牌，不足则跳过。"),
+            "每回合开始时，先检查灵术 3（不计随后获得的 2 点灵能）：成功则获得 {Amount} 层灵障并抽 1 张牌；不足则跳过。然后获得 2 点灵能。",
+            "每回合开始时，先检查灵术 3（不计随后获得的 2 点灵能）：成功则获得 {Amount} 层灵障并抽 1 张牌；不足则跳过。然后获得 2 点灵能。"),
         _ => new PowerLoc(
             "Medium Marathon",
-            "At the start of each turn, gain 2 Spirit. Spiritcraft 3 (excluding these 2): Gain 6 (8) Spirit Barrier and draw 1 card; skip if you cannot pay.",
-            "At the start of each turn, gain 2 Spirit. Spiritcraft 3 (excluding these 2): Gain 6 (8) Spirit Barrier and draw 1 card; skip if you cannot pay.")
+            "At the start of each turn, first check Spiritcraft 3 (not counting the 2 Spirit gained afterward): if successful, gain {Amount} Spirit Barrier and draw 1 card; otherwise skip. Then gain 2 Spirit.",
+            "At the start of each turn, first check Spiritcraft 3 (not counting the 2 Spirit gained afterward): if successful, gain {Amount} Spirit Barrier and draw 1 card; otherwise skip. Then gain 2 Spirit.")
     };
 
     public override async Task AfterPlayerTurnStart(PlayerChoiceContext choiceContext, Player player)

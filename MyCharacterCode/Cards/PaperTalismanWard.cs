@@ -28,7 +28,7 @@ public sealed class PaperTalismanWard() : MyCharacterCard(1, CardType.Skill, Car
         // 灵术段灵障获得量吃降灵倍率，显示缩放值（降灵中 ×1.5）；
         // 临时敏捷不吃倍率，保持静态。
         new SpiritcraftScaledVar("ScaledBarrier", "Barrier",
-            card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card.Owner, 3))
+            card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card, 3))
     ];
 
     public override List<(string, string)> Localization => LocManager.Instance.Language switch

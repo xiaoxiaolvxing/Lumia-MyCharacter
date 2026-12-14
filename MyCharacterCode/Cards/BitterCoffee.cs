@@ -47,10 +47,10 @@ public sealed class BitterCoffee() : MyCharacterCard(1, CardType.Skill, CardRari
             cardPlay.Player.Creature,
             this);
 
-        // 升级后的「多抽 0 (1) 张牌」写在 Power 的 Draw 变量上。
+        // Power.Apply 可能返回已有叠层对象；将本次抽牌增量加到累计值上。
         if (power is not null)
         {
-            power.DynamicVars["Draw"].BaseValue = DynamicVars["Draw"].IntValue;
+            power.DynamicVars["Draw"].BaseValue += DynamicVars["Draw"].IntValue;
         }
     }
 

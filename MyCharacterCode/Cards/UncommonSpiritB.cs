@@ -29,11 +29,11 @@ public sealed class SoulBarrierStack() : MyCharacterCard(1, CardType.Skill, Card
     {
         "zhs" => new CardLoc(
             "魂障叠甲",
-            "获得 {Barrier:diff()} 层灵障。灵术 3：使你当前灵障层数再增加 50%（向上取整，增量上限 {Cap:diff()} 层；降灵时变为 75%，上限同步 ×1.5）。",
+            "获得 {Barrier:diff()} 层灵障。灵术 3：使你当前灵障增加 50%（向上取整，最多增加 {Cap:diff()} 层；降灵时增幅与上限均按灵术倍率提升）。",
             ("flavor", "一层灵气不够厚，那就把整条街的游魂都叫过来搭人墙！")),
         _ => new CardLoc(
             "Soul Barrier Stack",
-            "Gain {Barrier:diff()} Spirit Barrier. Spiritcraft 3: Increase your current Spirit Barrier by another 50% (rounded up, cap {Cap:diff()}; 75% in Seance with the cap ×1.5).",
+            "Gain {Barrier:diff()} Spirit Barrier. Spiritcraft 3: Increase your current Spirit Barrier by 50% (rounded up, up to {Cap:diff()} additional; both the bonus and cap scale in Seance).",
             ("flavor", "One layer of spirit energy is not enough. Call every wandering soul on the street to form a wall."))
     };
 
@@ -98,11 +98,11 @@ public sealed class DeathWarrant() : MyCharacterCard(1, CardType.Attack, CardRar
     {
         "zhs" => new CardLoc(
             "索命催告",
-            "造成 {Damage:diff()} 点伤害，施加 {Haunting:diff()} 层灵祟。灵术 3：目标立即失去等同于其当前灵祟层数 {Percent:diff()}% 的生命（向下取整，不消耗灵祟，并立刻判定灵祟即死）。",
+            "造成 {Damage:diff()} 点伤害并施加 {Haunting:diff()} 层灵祟。灵术 3：目标失去相当于其当前灵祟层数 {Percent:diff()}% 的生命（向下取整）。",
             ("flavor", "“灵界物业通知单：您的阳间居留额度即将到期，请尽快办理退房！”")),
         _ => new CardLoc(
             "Death Warrant",
-            "Deal {Damage:diff()} damage. Apply {Haunting:diff()} Haunting. Spiritcraft 3: The target immediately loses HP equal to {Percent:diff()}% of its Haunting (rounded down, Haunting is not consumed, then check Haunting death).",
+            "Deal {Damage:diff()} damage and apply {Haunting:diff()} Haunting. Spiritcraft 3: The target loses HP equal to {Percent:diff()}% of its current Haunting (rounded down).",
             ("flavor", "Spirit Realm Property Notice: your mortal residency is expiring. Please check out promptly."))
     };
 

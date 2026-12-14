@@ -12,8 +12,7 @@ namespace MyCharacter.MyCharacterCode.Cards;
 
 /// <summary>
 /// #85 灵障反击：获得 8 (11) 层【灵障】。
-/// 灵术 3：本回合每当你的【灵障】抵消伤害时，对攻击者造成 6 (9) 点伤害并施加 2 (3) 层【灵祟】。
-/// 反击效果只在灵术触发成功时生效，持续到本回合结束。
+/// 灵术 3 成功后，反击能力持续至敌方回合结束；每次敌方攻击命令中，灵障首次抵消伤害时，对攻击者造成 6 (9) 点伤害并施加 2 (3) 层【灵祟】。
 /// </summary>
 public sealed class BarrierCounter() : MyCharacterCard(2, CardType.Skill, CardRarity.Uncommon, TargetType.Self), ISpiritSkillCard
 {
@@ -24,18 +23,18 @@ public sealed class BarrierCounter() : MyCharacterCard(2, CardType.Skill, CardRa
         new DynamicVar("Haunting", 2),
         // 灵祟获得量吃降灵倍率，显示缩放值；反击伤害不吃倍率，保持静态。
         new SpiritcraftScaledVar("ScaledHaunting", "Haunting",
-            card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card.Owner, 3))
+            card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card, 3))
     ];
 
     public override List<(string, string)> Localization => LocManager.Instance.Language switch
     {
         "zhs" => new CardLoc(
             "灵障反击",
-            "获得 {Barrier:diff()} 层灵障。灵术 3：本回合每当你的灵障抵消伤害时，对攻击者造成 {Damage:diff()} 点伤害并施加 {ScaledHaunting:diff()} 层灵祟。",
+            "获得 {Barrier:diff()} 层灵障。灵术 3：效果持续至敌方回合结束；每次敌方攻击命令中，灵障首次抵消伤害时，对攻击者造成 {Damage:diff()} 点伤害并施加 {ScaledHaunting:diff()} 层灵祟。",
             ("flavor", "撞上符纸墙的倒霉蛋很快会发现：那面墙还会还手。")),
         _ => new CardLoc(
             "Barrier Counter",
-            "Gain {Barrier:diff()} Spirit Barrier. Spiritcraft 3: This turn, whenever your Spirit Barrier prevents damage, deal {Damage:diff()} damage to the attacker and apply {ScaledHaunting:diff()} Haunting.",
+            "Gain {Barrier:diff()} Spirit Barrier. Spiritcraft 3: This effect lasts until the end of the enemy turn. During each enemy attack, the first time your Spirit Barrier prevents damage, deal {Damage:diff()} damage to the attacker and apply {ScaledHaunting:diff()} Haunting.",
             ("flavor", "Anyone who hits the talisman wall soon learns the wall hits back."))
     };
 
@@ -93,11 +92,11 @@ public sealed class EquivalentExchange : MyCharacterCard
     {
         "zhs" => new CardLoc(
             "等价交换",
-            "选择一项：将你当前全部灵障转化为等量灵能；或将你当前全部灵能转化为等量灵障。（转化不触发消费互生。）{IfUpgraded:show:抽 1 张牌。|}消耗。",
+            "选择一项：将全部灵障转化为等量灵能，或将全部灵能转化为等量灵障。转化不触发消费互生。{IfUpgraded:show:抽 1 张牌。|}消耗。",
             ("flavor", "等价交换是炼金术的规矩；侦探的规矩是——先算清楚哪边更划算。")),
         _ => new CardLoc(
             "Equivalent Exchange",
-            "Choose one: convert all your Spirit Barrier into Spirit, or all your Spirit into Spirit Barrier. (Conversion does not trigger mutual consumption.) {IfUpgraded:show:Draw 1 card.|}Exhaust.",
+            "Choose one: convert all Spirit Barrier into an equal amount of Spirit, or all Spirit into an equal amount of Spirit Barrier. Conversion does not trigger mutual consumption. {IfUpgraded:show:Draw 1 card.|}Exhaust.",
             ("flavor", "Alchemy says equal value. The detective's rule: first work out which side is worth more."))
     };
 
@@ -166,7 +165,7 @@ public sealed class BarrierStorm() : MyCharacterCard(2, CardType.Attack, CardRar
         new CalculationBaseVar(6),
         new ExtraDamageVar(1),
         new CalculatedDamageVar(ValueProp.Move).WithMultiplier(
-            (card, _) => MyCharacterMechanics.SpiritcraftReadyForDisplay(card.Owner, 4)
+            (card, _) => MyCharacterMechanics.SpiritcraftReadyForDisplay(card, 4)
                 ? card.Owner.Creature.GetPower<SpiritBarrierPower>()?.Amount ?? 0
                 : 0m)
     ];
@@ -175,11 +174,11 @@ public sealed class BarrierStorm() : MyCharacterCard(2, CardType.Attack, CardRar
     {
         "zhs" => new CardLoc(
             "灵障风暴",
-            "对所有敌人造成 {CalculatedDamage:diff()} 点伤害（灵术 4 可触发时已计入灵障附加）。灵术 4：再对所有敌人额外造成等同于你当前灵障层数的伤害。",
+            "对所有敌人造成 {CalculatedDamage:diff()} 点伤害。灵术 4：额外造成等同于当前灵障层数的伤害（已计入卡面总伤）。",
             ("flavor", "她把整面符纸墙推倒，砸向所有还没来得及跑的家伙。")),
         _ => new CardLoc(
             "Barrier Storm",
-            "Deal {CalculatedDamage:diff()} damage to ALL enemies (includes the Barrier bonus when Spiritcraft 4 can trigger). Spiritcraft 4: Deal additional damage to ALL enemies equal to your Spirit Barrier.",
+            "Deal {CalculatedDamage:diff()} damage to ALL enemies. Spiritcraft 4: Deal additional damage equal to your Spirit Barrier (included in the card's total damage).",
             ("flavor", "She pushes the whole talisman wall over onto everything that did not run fast enough."))
     };
 

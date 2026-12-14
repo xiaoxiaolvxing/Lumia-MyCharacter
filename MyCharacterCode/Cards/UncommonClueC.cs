@@ -14,7 +14,7 @@ namespace MyCharacter.MyCharacterCode.Cards;
 
 /// <summary>
 /// #33 重现现场：推演 2：选择弃牌堆中 1 张非稀有牌置入手牌，
-/// 使其在本回合内费用减少 1 (2) 点。升级后额外：获得 1 点线索。
+/// 使其本回合能量费用减少 1 (2) 点。升级后额外：获得 1 点线索。
 /// </summary>
 public sealed class RecreateScene() : MyCharacterCard(1, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
 {
@@ -24,11 +24,11 @@ public sealed class RecreateScene() : MyCharacterCard(1, CardType.Skill, CardRar
     {
         "zhs" => new CardLoc(
             "重现现场",
-            "推演 2：选择弃牌堆中 1 张非稀有牌置入手牌，使其在本回合内费用减少 {Discount:diff()} 点。{IfUpgraded:show:获得 1 点线索。|}",
+            "推演 2：从弃牌堆选择 1 张非稀有牌加入手牌，使其本回合能量费用减少 {Discount:diff()} 点。{IfUpgraded:show:获得 1 点线索。|}",
             ("flavor", "「让我们把时间倒回三分钟前——看清楚我是怎么揍你的！」")),
         _ => new CardLoc(
             "Recreate the Scene",
-            "Predict 2: Put a non-Rare card from your discard pile into your hand. It costs {Discount:diff()} less this turn. {IfUpgraded:show:Gain 1 Clue.|}",
+            "Predict 2: Choose a non-Rare card from your discard pile and put it into your hand. Its Energy cost is reduced by {Discount:diff()} this turn. {IfUpgraded:show:Gain 1 Clue.|}",
             ("flavor", "Let's rewind three minutes. Watch closely how I hit you."))
     };
 
@@ -76,9 +76,8 @@ public sealed class RecreateScene() : MyCharacterCard(1, CardType.Skill, CardRar
 }
 
 /// <summary>
-/// #34 连环质询：造成 4 (6) 点伤害 3 次。
-/// 推演 2：每段伤害使目标本回合失去 1 点力量（共 -3 点临时力量）；
-/// 若处于【明察】，再额外造成 1 次伤害。
+/// #34 连环质询：推演 2：造成 4 (6) 点伤害 3 次；每次命中使目标本回合失去 1 点力量。
+/// 若处于【明察】，额外命中 1 次（每次推演最多 4 次命中，最多失去 4 点力量）。
 /// </summary>
 public sealed class ChainInterrogation() : MyCharacterCard(2, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy)
 {
@@ -92,11 +91,11 @@ public sealed class ChainInterrogation() : MyCharacterCard(2, CardType.Attack, C
     {
         "zhs" => new CardLoc(
             "连环质询",
-            "造成 {Damage:diff()} 点伤害 {Hits:diff()} 次。推演 2：每段伤害使目标本回合失去 1 点力量（共 -3 点临时力量）；若处于明察，再额外造成 1 次伤害。",
+            "推演 2：造成 {Damage:diff()} 点伤害 {Hits:diff()} 次；每次命中使目标本回合失去 1 点力量。若处于明察，额外命中 1 次（每次推演最多 4 次命中，最多失去 4 点力量）。",
             ("flavor", "连珠炮一样的怪问题砸过去，怪物连自己本来要放什么招都忘了。")),
         _ => new CardLoc(
             "Chain Interrogation",
-            "Deal {Damage:diff()} damage {Hits:diff()} times. Predict 2: each hit makes the target lose 1 Strength this turn (-3 temporary Strength). If you are in Insight, deal 1 more hit.",
+            "Predict 2: Deal {Damage:diff()} damage {Hits:diff()} times. Each hit makes the target lose 1 Strength this turn. If you are in Insight, hit 1 additional time (up to 4 hits and 4 Strength lost per Predict).",
             ("flavor", "A barrage of odd questions, and the monster forgets what it was about to do."))
     };
 

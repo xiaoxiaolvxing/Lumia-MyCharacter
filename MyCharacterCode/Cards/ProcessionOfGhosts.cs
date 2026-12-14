@@ -8,8 +8,8 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 namespace MyCharacter.MyCharacterCode.Cards;
 
 /// <summary>
-/// #65 百鬼开路：获得 4 (5) 点【灵能】，进入【降灵】，
-/// 并使本回合【降灵】的灵障/灵祟获得倍率提升为 2 倍（替代原本 1.5 倍）。消耗。
+/// #65 百鬼开路：获得 4 点【灵能】，进入【降灵】，
+/// 并使本回合【降灵】的灵障/灵祟获得倍率提升为 2 倍（替代原本 1.5 倍）。升级后费用降低 1 点。消耗。
 /// </summary>
 public sealed class ProcessionOfGhosts : MyCharacterCard, IStanceSwitcherCard
 {
@@ -25,11 +25,11 @@ public sealed class ProcessionOfGhosts : MyCharacterCard, IStanceSwitcherCard
     {
         "zhs" => new CardLoc(
             "百鬼开路",
-            "获得 {Spirit:diff()} 点灵能，进入降灵，并使本回合降灵获得的灵障与灵祟层数提升至 2 倍（替代原本 1.5 倍，其余灵术数值不变）。消耗。",
+            "获得 {Spirit} 点灵能并进入降灵。本回合灵术获得的灵障与灵祟层数变为 2 倍（替代原本 1.5 倍）；其他灵术数值不变。消耗。", 
             ("flavor", "“全体灵界委托人听令——给本侦探把路让开！”")),
         _ => new CardLoc(
             "Procession of Ghosts",
-            "Gain {Spirit:diff()} Spirit. Enter Seance. This turn, Spiritcraft grants 2x Spirit Barrier and Haunting instead of 1.5x (other Spiritcraft values are unchanged). Exhaust.",
+            "Gain {Spirit} Spirit and enter Seance. This turn, Spiritcraft grants 2x Spirit Barrier and Haunting instead of 1.5x; other Spiritcraft values are unchanged. Exhaust.",
             ("flavor", "\"All spirit-realm clients, make way for this detective!\""))
     };
 
@@ -49,7 +49,6 @@ public sealed class ProcessionOfGhosts : MyCharacterCard, IStanceSwitcherCard
 
     protected override void OnUpgrade()
     {
-        DynamicVars["Spirit"].UpgradeValueBy(1);
         EnergyCost.UpgradeBy(-1);
     }
 }

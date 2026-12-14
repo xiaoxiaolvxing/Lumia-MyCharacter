@@ -28,11 +28,11 @@ public sealed class BarrierResonance() : MyCharacterCard(1, CardType.Skill, Card
     {
         "zhs" => new CardLoc(
             "灵障共鸣",
-            "获得 {Barrier:diff()} 层灵障。灵术 4：你每拥有 5 层灵障，抽 1 张牌（最多抽 {MaxDraw:diff()} 张），并获得 1 点能量。",
+            "获得 {Barrier:diff()} 层灵障。灵术 4：根据本牌结算后的灵障层数，每有 5 层抽 1 张牌（最多 {MaxDraw:diff()} 张），然后获得 1 点能量。",
             ("flavor", "符纸们嗡嗡共振，像是在开一场只有露弥娅听得见的作战会议。")),
         _ => new CardLoc(
             "Barrier Resonance",
-            "Gain {Barrier:diff()} Spirit Barrier. Spiritcraft 4: For each 5 Spirit Barrier you have, draw 1 card (up to {MaxDraw:diff()}), then gain 1 Energy.",
+            "Gain {Barrier:diff()} Spirit Barrier. Spiritcraft 4: Based on your Spirit Barrier after this card resolves, draw 1 card for every 5 Spirit Barrier you have (up to {MaxDraw:diff()} cards), then gain 1 Energy.",
             ("flavor", "The talismans hum in unison, holding a war council only Lumia can hear."))
     };
 
@@ -108,9 +108,9 @@ public sealed class HauntingShadow() : MyCharacterCard(1, CardType.Power, CardRa
 }
 
 /// <summary>
-/// #83 证物拼接：推演 2：从弃牌堆中选择 1 张攻击牌与 1 张技能牌置入手牌，
-/// 使其本回合费用减少 1 点。
-/// 升级后：改为使其本回合费用变为 0，并获得 1 点【线索】。
+/// #83 证物拼接：推演 2：从弃牌堆中选择可用的攻击牌与技能牌各 1 张加入手牌，
+/// 使其本回合能量费用各减少 1 点。
+/// 升级后：改为使其本回合能量费用变为 0，并获得 1 点【线索】。
 /// </summary>
 public sealed class EvidenceAssembly() : MyCharacterCard(1, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
 {
@@ -118,11 +118,11 @@ public sealed class EvidenceAssembly() : MyCharacterCard(1, CardType.Skill, Card
     {
         "zhs" => new CardLoc(
             "证物拼接",
-            "推演 2：从弃牌堆中选择 1 张攻击牌与 1 张技能牌置入手牌，使其本回合费用减少 1 点。{IfUpgraded:show:改为使其本回合费用变为 0，并获得 1 点线索。|}",
+            "推演 2：从弃牌堆中选择 1 张攻击牌与 1 张技能牌加入手牌（若有），使它们本回合的能量费用各减少 1 点。{IfUpgraded:show:改为使它们本回合的能量费用变为 0。获得 1 点线索。|}",
             ("flavor", "半枚指纹、半张车票、半句口供——拼起来刚好是完整的“就是你干的”。")),
         _ => new CardLoc(
             "Evidence Assembly",
-            "Predict 2: Put 1 Attack and 1 Skill from your discard pile into your hand. They cost 1 less this turn. {IfUpgraded:show:They cost 0 instead, and gain 1 Clue.|}",
+            "Predict 2: Choose 1 Attack and 1 Skill from your discard pile and put them into your hand, if available. Their Energy costs are reduced by 1 this turn. {IfUpgraded:show:Their Energy costs become 0 this turn instead. Gain 1 Clue.|}",
             ("flavor", "Half a print, half a ticket, half a statement, and together they spell guilty."))
     };
 
@@ -202,11 +202,11 @@ public sealed class DualSideEvidence() : MyCharacterCard(1, CardType.Skill, Card
     {
         "zhs" => new CardLoc(
             "双面取证",
-            "灵术 3：获得 {Gain:diff()} 点线索；推演 2：获得 {SpiritGain:diff()} 点灵能。若本次两者均成功触发，额外抽 {Draw:diff()} 张牌。（结算顺序：先判定灵术，再判定推演。）",
+            "灵术 3：获得 {Gain:diff()} 点线索。推演 2：获得 {SpiritGain:diff()} 点灵能。若两者均触发，额外抽 {Draw:diff()} 张牌。推演判定按打出前的线索计算。（先判定灵术，再判定推演。）",
             ("flavor", "正面拍照，背面通灵，一张底片洗出两份证据。")),
         _ => new CardLoc(
             "Dual-Side Evidence",
-            "Spiritcraft 3: Gain {Gain:diff()} Clue. Predict 2: Gain {SpiritGain:diff()} Spirit. If both trigger this play, draw {Draw:diff()} cards. (Spiritcraft resolves first.)",
+            "Spiritcraft 3: Gain {Gain:diff()} Clue. Predict 2: Gain {SpiritGain:diff()} Spirit. If both trigger, draw {Draw:diff()} cards. Predict checks your Clue before playing this card. (Spiritcraft resolves first.)",
             ("flavor", "Photograph the front, commune on the back. One negative, two pieces of evidence."))
     };
 

@@ -12,8 +12,8 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace MyCharacter.MyCharacterCode.Cards;
 
 /// <summary>
-/// #73 神探的奇思妙想：每当你随机弃掉一张牌时，不将其送入弃牌堆，
-/// 而是洗回抽牌堆顶并使其本场战斗费用永久 -1，同时获得 1 点【线索】与 1 点【灵能】。
+/// #73 神探的奇思妙想：每当你随机弃掉一张牌时，改为将其置于抽牌堆顶，使其本场战斗费用减少 1，
+/// 并获得 1 点【线索】与 1 点【灵能】。
 /// </summary>
 public sealed class DetectivesWhim() : MyCharacterCard(1, CardType.Power, CardRarity.Rare, TargetType.Self)
 {
@@ -21,11 +21,11 @@ public sealed class DetectivesWhim() : MyCharacterCard(1, CardType.Power, CardRa
     {
         "zhs" => new CardLoc(
             "神探的奇思妙想",
-            "每当你随机弃掉一张牌时，不将其送入弃牌堆，而是洗回抽牌堆顶并使其本场战斗费用永久 -1，同时获得 1 点线索与 1 点灵能。",
+            "每当你随机弃掉一张牌时，改为将其置于抽牌堆顶，使其本场战斗费用减少 1，并获得 1 点线索与 1 点灵能。",
             ("flavor", "别人眼里的冒失意外，全都是露弥娅早就计算好的（她自己死不承认是蒙的）。")),
         _ => new CardLoc(
             "Detective's Whim",
-            "Whenever you discard a card at random, put it on top of your draw pile instead of the discard pile, permanently reduce its cost by 1 for this combat, and gain 1 Clue and 1 Spirit.",
+            "Whenever you discard a card at random, put it on top of your draw pile instead, reduce its cost by 1 for this combat, and gain 1 Clue and 1 Spirit.",
             ("flavor", "Every accident is planned, insists Lumia, who absolutely did not just get lucky."))
     };
 
@@ -44,8 +44,8 @@ public sealed class DetectivesWhim() : MyCharacterCard(1, CardType.Power, CardRa
 
 /// <summary>
 /// #74 双界大搜查：造成 7 (9) 点伤害 3 次。
-/// 推演 2：再攻击 1 次并抽 2 张牌；
-/// 灵术 3：每次攻击（共 3 或 4 段）命中时施加 4 (6) 层【灵祟】并获得 3 (4) 层【灵障】。
+/// 灵术 3：每个实际命中段获得 2 (3) 层【灵障】（包括击杀目标的命中段）；目标存活时，按命中段数施加 3 (4) 层【灵祟】。
+/// 推演 2：再攻击 1 次并抽 2 张牌。
 /// </summary>
 public sealed class DualWorldSweep() : MyCharacterCard(2, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy), ISpiritSkillCard
 {
@@ -53,24 +53,24 @@ public sealed class DualWorldSweep() : MyCharacterCard(2, CardType.Attack, CardR
     [
         new DamageVar(7, DamageProps.card),
         new DynamicVar("Hits", 3),
-        new DynamicVar("Haunting", 4),
-        new DynamicVar("Barrier", 3),
+        new DynamicVar("Haunting", 3),
+        new DynamicVar("Barrier", 2),
         // 卡面显示灵术段每段灵祟/灵障缩放值（降灵中 ×1.5）。
         new SpiritcraftScaledVar("ScaledHaunting", "Haunting",
-            card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card.Owner, 3)),
+            card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card, 3)),
         new SpiritcraftScaledVar("ScaledBarrier", "Barrier",
-            card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card.Owner, 3))
+            card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card, 3))
     ];
 
     public override List<(string, string)> Localization => LocManager.Instance.Language switch
     {
         "zhs" => new CardLoc(
             "双界大搜查",
-            "造成 {Damage:diff()} 点伤害 {Hits} 次。推演 2：再攻击 1 次并抽 2 张牌；灵术 3：每次攻击（共 3 或 4 段）命中时施加 {ScaledHaunting:diff()} 层灵祟并获得 {ScaledBarrier:diff()} 层灵障。（先判定灵术，再判定推演。）",
+            "造成 {Damage:diff()} 点伤害 {Hits} 次。灵术 3：每个命中段获得 {ScaledBarrier:diff()} 层灵障（包括击杀目标的命中段）；若目标存活，则按命中段数施加 {ScaledHaunting:diff()} 层灵祟。推演 2：再攻击 1 次并抽 2 张牌。（先判定灵术，再判定推演。）",
             ("flavor", "人界警察局和灵界审判司联合执法——哪怕钻进地缝里也把你揪出来！")),
         _ => new CardLoc(
             "Dual-World Sweep",
-            "Deal {Damage:diff()} damage {Hits} times. Predict 2: Attack once more and draw 2 cards. Spiritcraft 3: Each hit (3 or 4 total) applies {ScaledHaunting:diff()} Haunting and grants {ScaledBarrier:diff()} Spirit Barrier. (Spiritcraft resolves first.)",
+            "Deal {Damage:diff()} damage {Hits} times. Spiritcraft 3: Each landed hit grants {ScaledBarrier:diff()} Spirit Barrier, including a hit that kills the target. If the target survives, apply {ScaledHaunting:diff()} Haunting per landed hit. Predict 2: Attack once more and draw 2 cards. (Spiritcraft resolves first.)",
             ("flavor", "Mortal police and spirit judges, working together. Not even a crack in the floor will hide you."))
     };
 
@@ -79,11 +79,13 @@ public sealed class DualWorldSweep() : MyCharacterCard(2, CardType.Attack, CardR
         var target = cardPlay.Target!;
 
         // 同牌双关键字：先判定【灵术】，再判定【推演】。
+        var spiritcraftMultiplier = 1m;
         var spiritcraftActive = await MyCharacterMechanics.TrySpiritcraft(
             choiceContext,
             cardPlay,
             3,
-            () => Task.CompletedTask);
+            () => Task.CompletedTask,
+            onSuccess: multiplier => spiritcraftMultiplier = multiplier);
 
         await Attack(target, DynamicVars["Hits"].IntValue, spiritcraftActive);
 
@@ -105,29 +107,38 @@ public sealed class DualWorldSweep() : MyCharacterCard(2, CardType.Attack, CardR
                 .WithHitCount(count)
                 .Execute(choiceContext);
 
-            if (!withSpiritcraft || !enemy.IsAlive)
+            if (!withSpiritcraft)
             {
                 return;
             }
 
-            // 每段命中各施加一次灵祟/灵障：以实际命中段数折算总层数。
+            // 各次攻击后按其结果计段；即使命中段中的最后一击击杀目标，仍发放对应灵障。
             var landed = command.Results.SelectMany(r => r).Count(r => r.Receiver == enemy);
             if (landed <= 0)
             {
                 return;
             }
 
-            await MyCharacterMechanics.ApplyHaunting(
-                choiceContext,
-                enemy,
-                landed * MyCharacterMechanics.ScaleSpiritcraft(cardPlay.Player, DynamicVars["Haunting"].IntValue),
-                cardPlay.Player.Creature,
-                this);
+            if (enemy.IsAlive)
+            {
+                await MyCharacterMechanics.ApplyHaunting(
+                    choiceContext,
+                    enemy,
+                    landed * MyCharacterMechanics.ScaleSpiritcraft(
+                        cardPlay.Player,
+                        DynamicVars["Haunting"].IntValue,
+                        spiritcraftMultiplier),
+                    cardPlay.Player.Creature,
+                    this);
+            }
 
             await MyCharacterMechanics.GainSpiritBarrier(
                 choiceContext,
                 cardPlay.Player,
-                landed * MyCharacterMechanics.ScaleSpiritcraft(cardPlay.Player, DynamicVars["Barrier"].IntValue),
+                landed * MyCharacterMechanics.ScaleSpiritcraft(
+                    cardPlay.Player,
+                    DynamicVars["Barrier"].IntValue,
+                    spiritcraftMultiplier),
                 this);
         }
     }
@@ -135,15 +146,14 @@ public sealed class DualWorldSweep() : MyCharacterCard(2, CardType.Attack, CardR
     protected override void OnUpgrade()
     {
         DynamicVars.Damage.UpgradeValueBy(2);
-        DynamicVars["Haunting"].UpgradeValueBy(2);
+        DynamicVars["Haunting"].UpgradeValueBy(1);
         DynamicVars["Barrier"].UpgradeValueBy(1);
     }
 }
 
 /// <summary>
 /// #75 真相与怪谈的终幕：造成 22 (30) 点伤害；
-/// 本场战斗中你每消耗过 1 点【线索】或 1 点【灵能】，该牌伤害永久 +2 (+3)，
-/// 并在打出时获得等量层数的【灵障】（最多获得 20 (30) 层）。
+/// 本场战斗累计消耗的每点【线索】或【灵能】使伤害增加 2 (3) 点；打出时按累计消耗点数获得【灵障】，最多 20 (30) 层。
 /// </summary>
 public sealed class FinaleOfTruthAndTales() : MyCharacterCard(3, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy)
 {
@@ -161,11 +171,11 @@ public sealed class FinaleOfTruthAndTales() : MyCharacterCard(3, CardType.Attack
     {
         "zhs" => new CardLoc(
             "真相与怪谈的终幕",
-            "造成 {CalculatedDamage:diff()} 点伤害；本场战斗中你每消耗过 1 点线索或 1 点灵能，该牌伤害永久 +{ExtraDamage:diff()}，并在打出时获得等量层数的灵障（最多获得 {BarrierCap:diff()} 层）。",
+            "造成 {CalculatedDamage:diff()} 点伤害。本场战斗每消耗 1 点线索或灵能，伤害增加 {ExtraDamage:diff()} 点；打出时，按累计消耗点数获得灵障（上限 {BarrierCap:diff()} 层）。",
             ("flavor", "“委托圆满解决！那么——尾款是用金币结，还是用灵界布丁结呢？”")),
         _ => new CardLoc(
             "Finale of Truth and Tales",
-            "Deal {CalculatedDamage:diff()} damage. For each Clue or Spirit you have spent this combat, this card permanently deals {ExtraDamage:diff()} more damage and grants that much Spirit Barrier when played (max {BarrierCap:diff()}).",
+            "Deal {CalculatedDamage:diff()} damage. For each Clue or Spirit spent this combat, this deals {ExtraDamage:diff()} more damage. When played, gain Spirit Barrier equal to the total spent (max {BarrierCap:diff()}).",
             ("flavor", "\"Case closed! So, will you pay in gold, or in spirit-realm pudding?\""))
     };
 

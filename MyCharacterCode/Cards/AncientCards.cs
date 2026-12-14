@@ -96,11 +96,11 @@ public sealed class ReopenCase() : MyCharacterCard(0, CardType.Skill, CardRarity
     {
         "zhs" => new CardLoc(
             "翻案",
-            "从弃牌堆选择 1 张牌加入手牌，其本回合费用变为 0（含灵能与线索消耗）。{IfUpgraded:show:改为本场战斗费用变为 0。|}保留。",
+            "从弃牌堆选择 1 张牌加入手牌。其能量、灵能与线索费用，以及推演和灵术的资源消耗，本回合变为 0。本效果提供的免费推演仍触发消费互生；本效果提供的免费灵术不触发消费互生。{IfUpgraded:show:改为本场战斗内生效。|}保留。",
             ("flavor", "这案子，结得可疑——重审！")),
         _ => new CardLoc(
             "Reopen the Case",
-            "Choose 1 card from your discard pile and add it to your hand. It costs 0 this turn (including Spirit and Clue costs). {IfUpgraded:show:It costs 0 for the rest of this combat instead.|}Retain.",
+            "Choose 1 card from your discard pile and add it to your hand. Its Energy, Spirit, and Clue costs, including Predict and Spiritcraft costs, are 0 this turn. Predict made free by this effect still triggers mutual consumption; Spiritcraft made free by this effect does not. {IfUpgraded:show:This lasts for the rest of combat instead.|}Retain.",
             ("flavor", "This verdict reeks of a mistake — reopen the case!"))
     };
 

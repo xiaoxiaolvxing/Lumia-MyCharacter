@@ -14,10 +14,7 @@ using MyCharacter.MyCharacterCode.Extensions;
 namespace MyCharacter.MyCharacterCode.Cards;
 
 /// <summary>
-/// #88 通灵马拉松：每回合开始时，获得 2 点【灵能】。
-/// 灵术 3（判定不含这 2 点）：获得 6 (8) 层【灵障】并抽 1 张牌。
-/// 实现为先判定灵术（只认回合开始时已有的灵能），判定后再发放 2 点灵能——
-/// 自身产出不抵扣自己的门槛，与卡牌通用口径一致；资源不足时本回合跳过，下回合继续判定。
+/// #88 通灵马拉松：每回合开始时，先检查灵术 3（不计随后获得的 2 点【灵能】）；成功则获得 6 (8) 层【灵障】并抽 1 张牌，然后获得 2 点【灵能】。
 /// </summary>
 public sealed class MediumMarathon() : MyCharacterCard(2, CardType.Power, CardRarity.Rare, TargetType.Self), ISpiritSkillCard
 {
@@ -27,11 +24,11 @@ public sealed class MediumMarathon() : MyCharacterCard(2, CardType.Power, CardRa
     {
         "zhs" => new CardLoc(
             "通灵马拉松",
-            "每回合开始时，获得 2 点灵能。灵术 3（不含这 2 点）：获得 {Barrier:diff()} 层灵障并抽 1 张牌，不足则跳过。",
+            "每回合开始时，先检查灵术 3（不计随后获得的 2 点灵能）；若成功，获得 {Barrier:diff()} 层灵障并抽 1 张牌；然后获得 2 点灵能。",
             ("flavor", "通灵要体力，破案要脑力，所以她两只口袋里装的全是能量饮料。")),
         _ => new CardLoc(
             "Medium Marathon",
-            "At the start of each turn, gain 2 Spirit. Spiritcraft 3 (excluding these 2): Gain {Barrier:diff()} Spirit Barrier and draw 1 card; skip if you cannot pay.",
+            "At the start of each turn, first check Spiritcraft 3 (not counting the 2 Spirit gained afterward). If successful, gain {Barrier:diff()} Spirit Barrier and draw 1 card. Then gain 2 Spirit.",
             ("flavor", "Communing takes stamina, solving takes brains, so both pockets are full of energy drinks."))
     };
 
@@ -52,8 +49,8 @@ public sealed class MediumMarathon() : MyCharacterCard(2, CardType.Power, CardRa
 /// #89 昼夜连勤：
 /// 灵术 3：本回合内解除【明察】与【降灵】的互斥
 /// （可同时持有两种姿态及其常驻效果，回合结束时仍按规则退出）。
-/// 推演 2：进入【明察】（不消耗进入【明察】通常所需的 4 点线索，也不获得该次进入的 1 点能量）。
-/// 按通用规则先判定【灵术】，再判定【推演】，两段各自独立判定。
+/// 推演 2：若本回合尚未进入过【明察】，则进入【明察】（不消耗通常所需的 4 点线索，也不获得该次进入的 1 点能量）。
+/// 按通用规则先判定【灵术】，再判定【推演】；若本回合已进入【明察】，则跳过推演及其费用。
 /// </summary>
 public sealed class DayNightShift : MyCharacterCard, ISpiritSkillCard
 {
@@ -65,11 +62,11 @@ public sealed class DayNightShift : MyCharacterCard, ISpiritSkillCard
     {
         "zhs" => new CardLoc(
             "昼夜连勤",
-            "灵术 3：本回合内解除明察与降灵的互斥（可同时持有两种姿态及其常驻效果，回合结束时仍按规则退出）。推演 2：进入明察（不消耗进入明察通常所需的 4 点线索，也不获得该次进入的 1 点能量）。",
+            "灵术 3：本回合内，明察与降灵可以共存。推演 2：若本回合尚未进入过明察，则进入明察（不消耗通常所需的 4 点线索，也不获得该次进入的 1 点能量）；若已进入过明察，则跳过推演及其费用。",
             ("flavor", "白班查案，夜班驱魔，中间那杯茶的时间用来写报告。")),
         _ => new CardLoc(
             "Day-Night Shift",
-            "Spiritcraft 3: This turn, Insight and Seance no longer exclude each other (both stances and their effects apply; they still exit by their own rules at end of turn). Predict 2: Enter Insight (without spending the usual 4 Clue or gaining that entry's 1 Energy).",
+            "Spiritcraft 3: Insight and Seance can coexist this turn. Predict 2: If you have not entered Insight this turn, enter Insight without spending the usual 4 Clue or gaining that entry's 1 Energy. If you already entered Insight this turn, skip Predict and its cost.",
             ("flavor", "Cases by day, exorcisms by night, and the tea break is for paperwork."))
     };
 
@@ -91,6 +88,12 @@ public sealed class DayNightShift : MyCharacterCard, ISpiritSkillCard
                 return Task.CompletedTask;
             });
 
+        // 灵术的消费互生可能已触发本回合首次明察；此时跳过推演，避免支付其 2 点线索。
+        if (LumiaCombatState.TryGet(cardPlay.Player)?.InsightEnteredThisTurn == true)
+        {
+            return;
+        }
+
         // 再推演：直接赋予明察姿态（不走常规进入流程）。
         await MyCharacterMechanics.TryPredict(
             choiceContext,
@@ -98,14 +101,12 @@ public sealed class DayNightShift : MyCharacterCard, ISpiritSkillCard
             2,
             () => MyCharacterMechanics.GrantInsightStance(choiceContext, cardPlay.Player, this));
     }
-
-    protected override void OnUpgrade() => EnergyCost.UpgradeBy(-1);
 }
 
 /// <summary>
 /// #90 灵界侦探社：每回合开始时，获得 1 点【线索】与 1 点【灵能】；
-/// 每当你触发【推演】或【灵术】时，获得 2 (3) 层【灵障】，
-/// 且每回合首次触发时额外获得 1 点【力量】（仅本回合）。
+/// 每次成功触发【推演】或【灵术】时，获得 2 (3) 层【灵障】，
+/// 且本回合首次触发时额外获得 1 点本回合【力量】。
 /// </summary>
 public sealed class SpiritDetectiveAgency() : MyCharacterCard(3, CardType.Power, CardRarity.Rare, TargetType.Self)
 {
@@ -115,11 +116,11 @@ public sealed class SpiritDetectiveAgency() : MyCharacterCard(3, CardType.Power,
     {
         "zhs" => new CardLoc(
             "灵界侦探社",
-            "每回合开始时，获得 1 点线索与 1 点灵能；每当你触发推演或灵术时，获得 {Barrier:diff()} 层灵障，且每回合首次触发时额外获得 1 点力量（仅本回合）。",
+            "每回合开始时，获得 1 点线索与 1 点灵能。每次成功触发推演或灵术时，获得 {Barrier:diff()} 层灵障；本回合首次触发时，额外获得 1 点本回合力量。",
             ("flavor", "招牌是露弥娅亲手写的，虽然“灵界”两个字被雨水晕成了“灵异”。")),
         _ => new CardLoc(
             "Spirit Detective Agency",
-            "At the start of each turn, gain 1 Clue and 1 Spirit. Whenever you trigger Predict or Spiritcraft, gain {Barrier:diff()} Spirit Barrier, and the first time each turn also gain 1 Strength this turn.",
+            "At the start of each turn, gain 1 Clue and 1 Spirit. Whenever Predict or Spiritcraft succeeds, gain {Barrier:diff()} Spirit Barrier. The first such trigger each turn also grants 1 Strength this turn.",
             ("flavor", "She painted the sign herself. The rain blurred one character into something spookier."))
     };
 

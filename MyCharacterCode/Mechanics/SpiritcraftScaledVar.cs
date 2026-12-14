@@ -23,7 +23,7 @@ public sealed class SpiritcraftScaledVar : CalculatedVar
     /// <param name="sourceVarName">来源变量名（保留原始值，供 OnPlay 计算）。</param>
     /// <param name="ready">
     /// 可选门控：灵术段数值仅在灵术可触发（灵能足够或下一次免费）时显示放大值，
-    /// 通常传 <c>card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card.Owner, 灵术门槛)</c>。
+    /// 通常传 <c>card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card, 灵术门槛)</c>，以识别单牌免费标记。
     /// 不传则始终按当前倍率显示。
     /// </param>
     public SpiritcraftScaledVar(string name, string sourceVarName, Func<CardModel, bool>? ready = null)

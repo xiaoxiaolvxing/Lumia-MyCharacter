@@ -25,7 +25,7 @@ public sealed class SceneSketch() : MyCharacterCard(1, CardType.Skill, CardRarit
     {
         "zhs" => new CardLoc(
             "现场速写",
-            "获得 {Block:diff()} 点格挡，获得 {Clue:diff()} 点线索。{IfUpgraded:show:抽 1 张牌。|}",
+            "获得 {Block:diff()} 点格挡和 {Clue:diff()} 点线索。{IfUpgraded:show:抽 1 张牌。|}",
             ("flavor", "记事本上的歪扭涂鸦，别人看着像鬼画符，露弥娅自己却一眼能读出凶手路线。")),
         _ => new CardLoc(
             "Scene Sketch",

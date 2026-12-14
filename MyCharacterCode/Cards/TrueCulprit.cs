@@ -28,11 +28,11 @@ public sealed class TrueCulprit() : MyCharacterCard(1, CardType.Attack, CardRari
     {
         "zhs" => new CardLoc(
             "真凶指认",
-            "造成 {Damage:diff()} 点伤害。推演 2：获得 {Vigor:diff()} 层活力并给予目标 {Vulnerable:diff()} 层易伤（若处于明察，活力翻倍）。",
+            "造成 {Damage:diff()} 点伤害。推演 2：获得 {Vigor:diff()} 层活力，并使目标获得 {Vulnerable:diff()} 层易伤（明察时活力翻倍）。",
             ("flavor", "“犯人就是你！”——虽然手指偶尔会不小心指到旁边的柱子。")),
         _ => new CardLoc(
             "True Culprit",
-            "Deal {Damage:diff()} damage. Predict 2: Gain {Vigor:diff()} Vigor and apply {Vulnerable:diff()} Vulnerable (double the Vigor if you are in Insight).",
+            "Deal {Damage:diff()} damage. Predict 2: Gain {Vigor:diff()} Vigor and apply {Vulnerable:diff()} Vulnerable to the target (double Vigor in Insight).",
             ("flavor", "\"The culprit is you!\" — though the finger does occasionally land on a nearby pillar."))
     };
 

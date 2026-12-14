@@ -23,8 +23,7 @@ namespace MyCharacter.MyCharacterCode.Mechanics;
 ///
 /// 关键约定：
 /// * 「推演 X」/「灵术 X」不足 X 时不扣点、不执行后续（<c>optional: true</c>）。
-/// * 「消费互生」只在**实际扣点且 X >= 2** 时返还 1 点对应资源。
-///   免消耗（《紧急预案》《降灵》衍生牌）不触发，除非规范明确写「视为消耗」。
+/// * 「消费互生」在 X >= 2 时返还 1 点对应资源；免费推演仍视为消耗并触发互生，牌级免费灵术（如降灵衍生牌）不触发。
 /// * 【明察】自动触发门槛默认 8（2026-12-13 削弱：6 -> 8），消耗 4，超出部分保留。
 /// </summary>
 public static class MyCharacterMechanics
@@ -343,12 +342,24 @@ public static class MyCharacterMechanics
     }
 
     /// <summary>
-    /// 显示用判定：灵术段数值是否将按缩放值生效（灵能足够，或下一次灵术免费）。
-    /// 供 <see cref="SpiritcraftScaledVar"/> 的 ready 门控使用，与 <see cref="TrySpiritcraft"/> 的判定一致。
+    /// 显示用判定：灵术段数值是否将按缩放值生效（灵能足够，或此牌/本回合灵术免费）。
     /// </summary>
     public static bool SpiritcraftReadyForDisplay(Player player, int cost)
         => SpiritAmount(player) >= cost
             || LumiaCombatState.TryGet(player)?.FreeNextPredictOrSpiritcraft == true;
+
+    /// <summary>
+    /// 卡牌重载可识别《翻案》赋予单牌的战斗内免费灵术标记。
+    /// </summary>
+    public static bool SpiritcraftReadyForDisplay(CardModel card, int cost)
+    {
+        var player = card.Owner;
+        var state = LumiaCombatState.TryGet(player);
+        return SpiritAmount(player) >= cost
+            || SpiritcraftFreeCast.IsActive(card, player)
+            || state?.SpiritcraftFreeCombatCards.Contains(card) == true
+            || state?.FreeNextPredictOrSpiritcraft == true;
+    }
 
     /// <summary>
     /// 尝试触发【灵术 X】。
@@ -362,7 +373,8 @@ public static class MyCharacterMechanics
         int cost,
         Func<Task> effect,
         AbstractModel? source = null,
-        int? availableSpirit = null)
+        int? availableSpirit = null,
+        Action<decimal>? onSuccess = null)
     {
         var player = cardPlay.Player;
         var combatState = cardPlay.Card.CombatState;
@@ -376,6 +388,8 @@ public static class MyCharacterMechanics
         // 用于《招魂灯影》《式神符弹》等「本牌先产出灵能、再灵术」的牌——
         // 消耗判定以快照为准，避免本牌自身产出的灵能直接喂给灵术门槛。
         var spiritAtCheck = availableSpirit ?? SpiritAmount(player);
+        // Snapshot stance and scaling before spending: mutual-consumption callbacks may change stance.
+        var wasInSeance = LumiaStance.InSeance(player);
         var multiplier = SpiritcraftMultiplier(player);
         var previousMultiplier = state?.SpiritcraftMultiplierOverride;
         var freeCast = SpiritcraftFreeCast.IsActive(cardPlay.Card, player)
@@ -404,6 +418,9 @@ public static class MyCharacterMechanics
                 state.FreeNextPredictOrSpiritcraft = false;
             }
 
+            // SpiritLinkedSlashes (UncommonSpiritA) and DualWorldSweep (RareFinalA) calculate scaled
+            // values after TrySpiritcraft returns; those callers need this pre-spend snapshot via onSuccess.
+            onSuccess?.Invoke(multiplier);
             await effect();
         }
         finally
@@ -416,6 +433,12 @@ public static class MyCharacterMechanics
 
         // 扣灵能时的消费互生可能让线索达到门槛而自动进入【明察】。
         // 本次灵术已按判定时的倍率结算完毕，这里再执行互斥换态。
+        await AllSpiritsReturnPower.OnSpiritcraftSucceeded(
+            choiceContext,
+            player,
+            cardPlay.Card,
+            wasInSeance);
+
         if (!StancesCanCoexist(player) && LumiaStance.InInsight(player))
         {
             var seance = player.Creature.GetPower<SeancePower>();
@@ -482,14 +505,14 @@ public static class MyCharacterMechanics
     /// 例：5 × 1.5 = 7.5 → 7；6 × 1.5 = 9 → 9。
     /// **只允许用于灵障/灵祟获得量**——伤害等其余灵术数值不缩放。
     /// </summary>
-    public static int ScaleSpiritcraft(Player player, int baseAmount)
+    public static int ScaleSpiritcraft(Player player, int baseAmount, decimal? multiplier = null)
     {
         if (baseAmount <= 0)
         {
             return baseAmount;
         }
 
-        return (int)decimal.Floor(baseAmount * SpiritcraftMultiplier(player));
+        return (int)decimal.Floor(baseAmount * (multiplier ?? SpiritcraftMultiplier(player)));
     }
 
     // ------------------------------------------------------------------

@@ -31,11 +31,11 @@ public sealed class SuddenTurn() : MyCharacterCard(1, CardType.Attack, CardRarit
     {
         "zhs" => new CardLoc(
             "急转直下",
-            "造成 {Damage:diff()} 点伤害；选择将至多 {Convert:diff()} 点线索转化为等量灵能，或将至多 {Convert:diff()} 点灵能转化为等量线索（转化不触发消费互生）。{IfUpgraded:show:此外，获得 1 点转化后对应的资源。|}",
+            "造成 {Damage:diff()} 点伤害；选择将至多 {Convert:diff()} 点线索转化为等量灵能，或将至多 {Convert:diff()} 点灵能转化为等量线索（转换本身不触发消费互生；获得线索仍可触发明察）。{IfUpgraded:show:此外，获得 1 点转化后对应的资源。|}",
             ("flavor", "查着查着发现凶手根本不是活人，侦探手册瞬间翻到了背面的《除灵篇》。")),
         _ => new CardLoc(
             "Sudden Turn",
-            "Deal {Damage:diff()} damage. Convert up to {Convert:diff()} Clue into Spirit, or up to {Convert:diff()} Spirit into Clue. Conversion does not trigger mutual consumption. {IfUpgraded:show:Also gain 1 of the converted resource.|}",
+            "Deal {Damage:diff()} damage. Convert up to {Convert:diff()} Clue into the same amount of Spirit, or up to {Convert:diff()} Spirit into the same amount of Clue. Conversion itself does not trigger mutual consumption, but gaining Clue can still trigger Insight. {IfUpgraded:show:Also gain 1 of the converted resource.|}",
             ("flavor", "The culprit is not alive. Flip the detective manual to the exorcism chapter."))
     };
 

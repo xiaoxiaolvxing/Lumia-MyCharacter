@@ -11,7 +11,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace MyCharacter.MyCharacterCode.Cards;
 
 /// <summary>
-/// #29 死角狙击：造成 9 (12) 点伤害（该牌攻击无视格挡）。
+/// #29 死角狙击：造成 8 (11) 点伤害（该牌攻击无视格挡）。
 /// 推演 2：额外造成 5 (8) 点伤害；若你处于【明察】，返还 1 点能量。
 /// </summary>
 public sealed class DeadAngleSnipe() : MyCharacterCard(1, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy)
@@ -79,7 +79,7 @@ public sealed class DeadAngleSnipe() : MyCharacterCard(1, CardType.Attack, CardR
 /// <summary>
 /// #30 不在场证明：获得 7 (10) 点格挡。
 /// 推演 2：获得 1 (2) 层【人工制品】；若已有【人工制品】，
-/// 改为获得 1 层【残影】（本回合格挡在下回合开始时不清空）。
+/// 改为获得 1 层【残影】。
 /// </summary>
 public sealed class Alibi() : MyCharacterCard(1, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
 {
@@ -93,11 +93,11 @@ public sealed class Alibi() : MyCharacterCard(1, CardType.Skill, CardRarity.Unco
     {
         "zhs" => new CardLoc(
             "不在场证明",
-            "获得 {Block:diff()} 点格挡。推演 2：获得 {Artifact:diff()} 层人工制品（若已有人工制品，改为获得 1 层残影：本回合格挡在下回合开始时不清空）。",
+            "获得 {Block:diff()} 点格挡。推演 2：获得 {Artifact:diff()} 层人工制品；若已有人工制品，改为获得 1 层残影（本回合格挡在下回合开始时不清空）。", 
             ("flavor", "“案发当时本侦探明明在灵界喝下午茶，这口锅我可不背！”")),
         _ => new CardLoc(
             "Alibi",
-            "Gain {Block:diff()} Block. Predict 2: Gain {Artifact:diff()} Artifact. If you already had Artifact, gain 1 Blur instead (your Block is not removed at the start of next turn).",
+            "Gain {Block:diff()} Block. Predict 2: Gain {Artifact:diff()} Artifact. If you already had Artifact, gain 1 Blur instead (your Block is not removed at the start of next turn).", 
             ("flavor", "I was having tea in the spirit realm at the time. That blame is not mine."))
     };
 

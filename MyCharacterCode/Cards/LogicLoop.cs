@@ -27,11 +27,11 @@ public sealed class LogicLoop() : MyCharacterCard(1, CardType.Skill, CardRarity.
     {
         "zhs" => new CardLoc(
             "逻辑闭环",
-            "获得 {Block:diff()} 点格挡。推演 2（或处于明察时）：你本回合打出的下一张攻击牌会额外再打出 1 次。{IfUpgraded:show:本回合额外再打出的牌可作用于任意技能或攻击牌。|}",
+            "获得 {Block:diff()} 点格挡。{IfUpgraded:show:推演 2（或处于明察时）：你本回合打出的下一张技能或攻击牌会额外再打出 1 次。|推演 2（或处于明察时）：你本回合打出的下一张攻击牌会额外再打出 1 次。}",
             ("flavor", "前因后果严丝合缝，连拳头落下去的回音都是双份的。")),
         _ => new CardLoc(
             "Logic Loop",
-            "Gain {Block:diff()} Block. Predict 2 (or if you are in Insight): the next Attack you play this turn is played an additional time. {IfUpgraded:show:The additional play can apply to any Skill or Attack.|}",
+            "Gain {Block:diff()} Block. {IfUpgraded:show:Predict 2 (or if you are in Insight): the next Skill or Attack you play this turn is played an additional time.|Predict 2 (or if you are in Insight): the next Attack you play this turn is played an additional time.}",
             ("flavor", "The logic holds so tightly that even the echo of the punch comes back twice."))
     };
 

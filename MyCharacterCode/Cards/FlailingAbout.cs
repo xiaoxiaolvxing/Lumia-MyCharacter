@@ -30,7 +30,7 @@ public sealed class FlailingAbout() : MyCharacterCard(1, CardType.Attack, CardRa
             ("flavor", "包里的零碎噼里啪啦掉了一地，却刚好砸中了藏在暗处的机关。")),
         _ => new CardLoc(
             "Flailing About",
-            "Deal {Damage:diff()} damage to a random enemy {Hits:diff()} times. Discard a random card. If a card was discarded, gain {Clue:diff()} Clue and {Spirit:diff()} Spirit.",
+            "Deal {Damage:diff()} damage to a random enemy {Hits:diff()} times. Discard a random card from your hand. If one was discarded, gain {Clue:diff()} Clue and {Spirit:diff()} Spirit.",
             ("flavor", "The odds and ends in Lumia's bag hit something hiding in the dark."))
     };
 

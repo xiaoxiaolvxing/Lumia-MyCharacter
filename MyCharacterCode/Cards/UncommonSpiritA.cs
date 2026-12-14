@@ -75,7 +75,7 @@ public sealed class SpiritLinkedSlashes() : MyCharacterCard(1, CardType.Attack, 
         new DynamicVar("Haunting", 3),
         // 卡面显示灵术段每段灵祟缩放值（降灵中 ×1.5）。
         new SpiritcraftScaledVar("ScaledHaunting", "Haunting",
-            card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card.Owner, 3))
+            card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card, 3))
     ];
 
     public override List<(string, string)> Localization => LocManager.Instance.Language switch
@@ -98,11 +98,13 @@ public sealed class SpiritLinkedSlashes() : MyCharacterCard(1, CardType.Attack, 
         // 规范要求「灵术触发后，本次攻击的每一段都附加效果」，
         // 若把它放在伤害循环之后，就只有额外那一段能吃到加成（曾如此，属 bug）。
         // 判定本身只是扣灵能 + 置倍率，不会造成伤害，提前调用是安全的。
+        var spiritcraftMultiplier = 1m;
         var spiritcraftActive = await MyCharacterMechanics.TrySpiritcraft(
             choiceContext,
             cardPlay,
             3,
-            () => Task.CompletedTask);
+            () => Task.CompletedTask,
+            onSuccess: multiplier => spiritcraftMultiplier = multiplier);
 
         await Attack(target, DynamicVars["Hits"].IntValue, scaleDamage: false);
 
@@ -139,7 +141,7 @@ public sealed class SpiritLinkedSlashes() : MyCharacterCard(1, CardType.Attack, 
             await MyCharacterMechanics.ApplyHaunting(
                 choiceContext,
                 enemy,
-                landed * MyCharacterMechanics.ScaleSpiritcraft(cardPlay.Player, DynamicVars["Haunting"].IntValue),
+                landed * MyCharacterMechanics.ScaleSpiritcraft(cardPlay.Player, DynamicVars["Haunting"].IntValue, spiritcraftMultiplier),
                 cardPlay.Player.Creature,
                 this);
         }

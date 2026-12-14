@@ -9,7 +9,7 @@ using MegaCrit.Sts2.Core.Localization;
 namespace MyCharacter.MyCharacterCode.Cards;
 
 /// <summary>
-/// #05 降灵敕令：消耗 2 点【灵能】：进入【降灵】。
+/// #05 降灵敕令：消耗 3 点【灵能】：进入【降灵】。
 /// 升级后额外：获得 1 点【灵能】。
 /// 灵能消耗仍由卡牌费用结算（与《幽界借道》同款写法），因此需要在这里补一次消费互生。
 /// </summary>

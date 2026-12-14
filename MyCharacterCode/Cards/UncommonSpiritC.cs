@@ -73,7 +73,7 @@ public sealed class ShikigamiGuard() : MyCharacterCard(2, CardType.Skill, CardRa
 
 /// <summary>
 /// #46 灵脉喷涌：获得 2 (3) 点灵能。
-/// 若处于【降灵】，额外获得 1 点能量并抽 1 张牌。消耗。
+/// 若处于【降灵】，额外获得 1 点能量并抽 1 张牌。消耗。升级不提升固定能量值。
 /// </summary>
 public sealed class SpiritVeinSurge : MyCharacterCard
 {
@@ -90,11 +90,11 @@ public sealed class SpiritVeinSurge : MyCharacterCard
     {
         "zhs" => new CardLoc(
             "灵脉喷涌",
-            "获得 {Spirit:diff()} 点灵能。若处于降灵，额外获得 {Energy:diff()} 点能量并抽 1 张牌。消耗。",
+            "获得 {Spirit:diff()} 点灵能。若处于降灵，额外获得固定的 {Energy:diff()} 点能量并抽 1 张牌。消耗。",
             ("flavor", "高塔地板底下全是从前留下的灵脉，踩对砖块就能白捡一肚子灵气。")),
         _ => new CardLoc(
             "Spirit Vein Surge",
-            "Gain {Spirit:diff()} Spirit. If in Seance, also gain {Energy:diff()} Energy and draw 1 card. Exhaust.",
+            "Gain {Spirit:diff()} Spirit. If in Seance, also gain a fixed {Energy:diff()} Energy and draw 1 card. Exhaust.",
             ("flavor", "Spirit veins run under the tower floor. Step on the right tile and the energy is free."))
     };
 
@@ -111,11 +111,7 @@ public sealed class SpiritVeinSurge : MyCharacterCard
         await CardPileCmd.Draw(choiceContext, 1, cardPlay.Player, false);
     }
 
-    protected override void OnUpgrade()
-    {
-        DynamicVars["Spirit"].UpgradeValueBy(1);
-        DynamicVars["Energy"].UpgradeValueBy(1);
-    }
+    protected override void OnUpgrade() => DynamicVars["Spirit"].UpgradeValueBy(1);
 }
 
 /// <summary>
@@ -130,7 +126,7 @@ public sealed class GrudgeResonance() : MyCharacterCard(1, CardType.Skill, CardR
         new DynamicVar("Haunting", 6),
         // 卡面显示灵术段缩放值（降灵中 ×1.5）；基础段的扩散百分比不参与倍率，保持原值显示。
         new SpiritcraftScaledVar("ScaledHaunting", "Haunting",
-            card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card.Owner, 3))
+            card => MyCharacterMechanics.SpiritcraftReadyForDisplay(card, 3))
     ];
 
     public override List<(string, string)> Localization => LocManager.Instance.Language switch

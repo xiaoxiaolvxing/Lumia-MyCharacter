@@ -11,9 +11,8 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace MyCharacter.MyCharacterCode.Cards;
 
 /// <summary>
-/// #35 密室拆解：造成 10 (14) 点伤害；击碎目标至多 10 (16) 点格挡，
-/// 若成功击碎了任意格挡，获得 3 (4) 点线索并给予 1 层易伤。
-/// 结算顺序：先击碎格挡，再结算伤害。
+/// #35 密室拆解：先击碎目标至多 10 (16) 点格挡，再造成 10 (14) 点伤害。
+/// 若击碎了任意格挡，获得 3 (4) 点线索并给予 1 层易伤。
 /// </summary>
 public sealed class SealedRoomBreaker() : MyCharacterCard(1, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy)
 {
@@ -28,11 +27,11 @@ public sealed class SealedRoomBreaker() : MyCharacterCard(1, CardType.Attack, Ca
     {
         "zhs" => new CardLoc(
             "密室拆解",
-            "造成 {Damage:diff()} 点伤害；击碎目标至多 {Break:diff()} 点格挡，若成功击碎了任意格挡，获得 {Clue:diff()} 点线索并给予 1 层易伤。",
+            "先击碎目标至多 {Break:diff()} 点格挡，再造成 {Damage:diff()} 点伤害。若击碎了任意格挡，获得 {Clue:diff()} 点线索并给予 1 层易伤。",
             ("flavor", "世上没有真正的密室，如果有，那就是撬棍还不够长。")),
         _ => new CardLoc(
             "Sealed Room Breaker",
-            "Deal {Damage:diff()} damage. Break up to {Break:diff()} of the target's Block. If any Block was broken, gain {Clue:diff()} Clue and apply 1 Vulnerable.",
+            "First break up to {Break:diff()} of the target's Block, then deal {Damage:diff()} damage. If any Block was broken, gain {Clue:diff()} Clue and apply 1 Vulnerable.",
             ("flavor", "There is no such thing as a sealed room. If there is, the crowbar is too short."))
     };
 

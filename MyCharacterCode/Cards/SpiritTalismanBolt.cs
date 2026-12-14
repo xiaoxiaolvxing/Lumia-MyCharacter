@@ -26,11 +26,11 @@ public sealed class SpiritTalismanBolt() : MyCharacterCard(1, CardType.Attack, C
     {
         "zhs" => new CardLoc(
             "驱灵符弹",
-            "造成 {Damage:diff()} 点伤害，获得 {Spirit:diff()} 点灵能。灵术 3：再造成 {SpiritDamage:diff()} 点伤害。",
+            "造成 {Damage:diff()} 点伤害，获得 {Spirit:diff()} 点灵能。灵术 3：再造成 {SpiritDamage:diff()} 点伤害。灵术门槛按本牌获得灵能前的灵能判定；本牌获得的灵能不能支付该门槛。",
             ("flavor", "「biu——！」她每次扔符纸的时候都非要自己配音。")),
         _ => new CardLoc(
             "Spirit Talisman Bolt",
-            "Deal {Damage:diff()} damage. Gain {Spirit:diff()} Spirit. Spiritcraft 3: Deal {SpiritDamage:diff()} more damage.",
+            "Deal {Damage:diff()} damage. Gain {Spirit:diff()} Spirit. Spiritcraft 3: Deal {SpiritDamage:diff()} more damage. The Spiritcraft check uses your Spirit before this card gains Spirit; Spirit gained from this card cannot pay its cost.",
             ("flavor", "Biu! She insists on doing the sound effect herself."))
     };
 

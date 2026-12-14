@@ -13,8 +13,8 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace MyCharacter.MyCharacterCode.Cards;
 
 /// <summary>
-/// #50 双界回响：每当触发「消费互生」时，额外多返还 1 点对应资源，并抽 1 张牌
-/// （每回合最多触发 2 (3) 次抽牌）。升级后固有。
+/// #50 双界回响：每当触发「消费互生」时，额外获得 1 点对应的另一种资源，并抽 1 张牌
+/// （每回合最多抽 2 (3) 张）。升级后固有。
 /// </summary>
 public sealed class DualWorldEcho() : MyCharacterCard(1, CardType.Power, CardRarity.Uncommon, TargetType.Self)
 {
@@ -24,11 +24,11 @@ public sealed class DualWorldEcho() : MyCharacterCard(1, CardType.Power, CardRar
     {
         "zhs" => new CardLoc(
             "双界回响",
-            "每当触发消费互生时，额外多返还 1 点对应资源，并抽 1 张牌（每回合最多触发 {Draws:diff()} 次抽牌）。",
+            "每当触发消费互生时，额外获得 1 点对应的另一种资源，并抽 1 张牌（每回合最多抽 {Draws:diff()} 张）。{IfUpgraded:show:固有。|}",
             ("flavor", "表世界的钟摆往左晃一下，里世界的风铃就一定往右响两声。")),
         _ => new CardLoc(
             "Dual-World Echo",
-            "Whenever mutual consumption triggers, refund 1 extra of that resource and draw 1 card (up to {Draws:diff()} draws per turn).",
+            "Whenever mutual consumption triggers, gain 1 extra of the other resource and draw 1 card (up to {Draws:diff()} cards per turn). {IfUpgraded:show:Innate.|}",
             ("flavor", "Swing the pendulum left in this world, and a wind chime rings twice to the right in the other."))
     };
 
@@ -50,8 +50,8 @@ public sealed class DualWorldEcho() : MyCharacterCard(1, CardType.Power, CardRar
 }
 
 /// <summary>
-/// #51 歪打正着：造成 9 (12) 点伤害，随机弃 1 张手牌；自动免费打出该被弃牌。
-/// 不可打出的诅咒/状态牌仅弃置。
+/// #51 歪打正着：造成 9 (12) 点伤害，随机弃 1 张手牌并免费打出；升级后可选择弃牌。
+/// 不可打出的牌仅弃置。
 /// </summary>
 public sealed class AccidentalHit() : MyCharacterCard(1, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy)
 {
@@ -61,11 +61,11 @@ public sealed class AccidentalHit() : MyCharacterCard(1, CardType.Attack, CardRa
     {
         "zhs" => new CardLoc(
             "歪打正着",
-            "造成 {Damage:diff()} 点伤害，随机弃 1 张手牌；自动免费打出该被弃牌（若需指定目标则随机敌方，不可打出的牌仅弃置）。{IfUpgraded:show:改为从手牌中选择 1 张牌弃置并免费打出。|}",
+            "造成 {Damage:diff()} 点伤害，{IfUpgraded:show:从手牌中选择 1 张牌弃置|随机弃置 1 张手牌}并免费打出它（若它需指定敌人目标，则随机选择存活敌人；不可打出的牌仅弃置）。",
             ("flavor", "“我原本只是想扔手电筒，谁知道把压箱底的除灵大符扔出去了！”")),
         _ => new CardLoc(
             "Accidental Hit",
-            "Deal {Damage:diff()} damage. Discard a random card, then auto-play it for free (random enemy if targeted; unplayable cards are only discarded). {IfUpgraded:show:Choose and discard 1 card from your hand to auto-play it for free instead.|}",
+            "Deal {Damage:diff()} damage. {IfUpgraded:show:Choose a card from your hand to discard|Discard a random card} and auto-play it for free (if it requires an enemy target, choose a random living enemy; unplayable cards are only discarded).",
             ("flavor", "I only meant to throw the flashlight. The big exorcism talisman went out instead."))
     };
 
