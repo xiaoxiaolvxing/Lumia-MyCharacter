@@ -47,6 +47,11 @@ public abstract class MyCharacterCard(int cost, CardType type, CardRarity rarity
     {
         get
         {
+            if (Rarity == CardRarity.Basic)
+            {
+                yield return LumiaKeywordTips.Beginner;
+            }
+
             if (HasKeyword("推演", "Predict"))
             {
                 yield return LumiaKeywordTips.Predict;
