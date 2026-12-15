@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <strong>《Slay the Spire 2》自定义角色 Mod —— 灵隙侦探露弥娅</strong><br>
-  接案横跨人间与灵界的古灵精怪少女侦探，得知尖塔的存在后，迫不及待地前来探寻未知。
+  <strong>人间查案，灵界问鬼。</strong><br>
+  《Slay the Spire 2》自定义角色 Mod
 </p>
 
 <p align="center">
@@ -21,8 +21,25 @@
 </p>
 
 > [!IMPORTANT]
-> **v1.2.0 新手引导更新（文案压短版）。** 选人简介与悬停提示已大幅缩短；无玩法改动。
-> 非官方粉丝作品，与 Mega Crit 无关。仅适用于 public-beta 测试分支（实测 v0.115.0），必须安装最新版 [BaseLib](https://github.com/Alchyr/BaseLib-StS2)（by Alchyr）。
+> 非官方粉丝作品，与 Mega Crit 无关。仅适用于 `public-beta` 测试分支（实测 v0.115.0），必须安装最新版 [BaseLib](https://github.com/Alchyr/BaseLib-StS2)（by Alchyr）。
+
+露弥娅是往返人间与灵界的少女侦探。她带着一只双面怀表和一群热心过头的幽灵助手，专接别人不敢碰的怪谈委托。听说尖塔里藏着从未结案的真相后，她带上怀表和笔记本，顺着委托留下的地址出发了。
+
+## 为什么玩露弥娅
+
+- **两套资源，两条路线**：线索支付【推演】，灵能支付【灵术】；明察偏进攻，降灵偏灵障/灵祟。
+- **每回合都有取舍**：先攒线索进明察，还是先降灵拿灵障/灵祟？
+- **完整角色内容**：92 张可打出卡牌 + 6 个 Token 选项、14 件遗物、5 个事件、4 种药水。
+- **全套自定义美术**：卡图、立绘、动画；多人催促气泡与先古者对白已适配。
+
+## 核心机制
+
+| 机制 | 说明 |
+| --- | --- |
+| **线索 / 推演** | 用线索支付卡牌上的【推演 X】；线索到 8 点自动进入【明察】 |
+| **明察** | 花 4 线索换 1 能量；本回合攻击无视格挡和虚弱。每回合一次 |
+| **降灵 / 灵术** | 灵能支付【灵术 X】；3 点可打《降灵敕令》进入【降灵】，灵术的灵障/灵祟获得量 ×1.5 |
+| **先古卡** | 《百灵听令》《翻案》与古老牙齿 / 尘土之书遗物联动 |
 
 ## 内容一览
 
@@ -33,29 +50,6 @@
 | 事件 | **5 个** | 委托、无头骑士假案等原创事件 |
 | 药水 | **4 种** | 真相灵药等原创药水 |
 | 联机 | 已适配 | 多人催促气泡与先古者对白 |
-
-## 核心机制
-
-| 机制 | 玩法 |
-| --- | --- |
-| **线索（推演）** | 用线索支付卡牌上的【推演 X】；线索到 8 点自动进入【明察】 |
-| **明察** | 花 4 线索换 1 能量；本回合攻击无视格挡和虚弱。每回合一次 |
-| **降灵 / 灵术** | 灵能支付【灵术 X】；3 点可打《降灵敕令》进入【降灵】，灵障/灵祟 ×1.5，《百鬼开路》×2 |
-| **免费效果** | 《紧急预案》《翻案》的免费推演按标示费用计入消费互生；《紧急预案》的免费灵术同样计入；《翻案》与降灵生成牌的免费灵术不计消耗 |
-| **先古卡** | 《百灵听令》《翻案》与古老牙齿 / 尘土之书遗物联动 |
-
-## v1.2.0 更新
-
-- **文案压短**：选人简介压成一段短介绍；线索、灵能、推演、灵术、明察、降灵的悬停提示全部压到 1–2 句。
-- **去掉说教式引导**：移除基础牌额外提示与发布页教学栏目。
-- **无玩法改动**：继承 v1.1.0 的全部平衡调整。
-
-## v1.1.0 平衡调整
-
-- **平衡调整**：《铁证如山》伤害与格挡最多计 5 点线索；《福尔摩斯之眼》抽牌改为 2/3；《神探的奇思妙想》每回合最多重定向 2 次；《双界大搜查》每击灵祟/灵障改为 3/4 与 2/3。
-- **触发与边界**：《万灵归宗》改为降灵中首次成功灵术后触发；《灵障反击》每次敌方攻击最多触发一次；修复《昼夜连勤》《镇魂拍击》《苦咖啡提神》等结算问题。
-- **文案与提示**：全套卡牌升级前后中英文说明精简，同步修正关键词与能力提示。
-- **完整改动**：见 [v1.1.0 Release](https://github.com/xiaoxiaolvxing/Lumia-MyCharacter/releases/tag/v1.1.0)。
 
 ## 截图预览
 
@@ -77,8 +71,10 @@
 
 ## 说明
 
+- 免费推演/灵术：免费推演计消耗；《紧急预案》的免费灵术计消耗；《翻案》与降灵生成牌的免费灵术不计消耗
 - 临时力量 / 敏捷会在回合结束自动回收；旧版本战斗中滞留的数值不会被追溯扣除
 - 游戏更新后若加载失败，先确认游戏分支与 BaseLib 版本均为最新
+- 版本更新与完整改动见 [GitHub Releases](https://github.com/xiaoxiaolvxing/Lumia-MyCharacter/releases)
 - 反馈问题请开 [Issue](https://github.com/xiaoxiaolvxing/Lumia-MyCharacter/issues)，附上游戏日志（`AppData/Roaming/SlayTheSpire2/logs/godot.log`）与相关卡牌、单人/多人信息
 
 ## 开发
@@ -101,12 +97,28 @@ dotnet publish ./MyCharacter.csproj -c Release
 
 ## English
 
-**Lumia, the Spirit Detective** — a character mod for Slay the Spire 2. A quirky young detective who takes cases from both the mortal world and the spirit realm, rushing off to explore the Spire the moment she learns of it.
+**Lumia, the Spirit Detective** — a character mod for Slay the Spire 2. A young detective who works between the mortal and spirit realms. With a double-faced pocket watch and a few overenthusiastic ghostly assistants, she takes the hauntings others refuse to touch. When a rumor says the Spire holds an unsolved truth, she packs her watch and notebook and follows the address on the commission.
+
+### Why play Lumia
+
+- **Two resources, two lines**: Clue pays for Predict, Spirit pays for Spiritcraft; Insight leans offense, Seance leans Barrier and Haunting.
+- **A choice every turn**: build Clue for Insight, or enter Seance first for Barrier and Haunting?
+- **Full character content**: 92 playable cards + 6 Token options, 14 relics, 5 events, and 4 potions.
+- **Custom art throughout**: card art, portraits, and animation; multiplayer pings and Ancient banter are supported.
+
+### Core mechanics
+
+| Mechanic | Description |
+| --- | --- |
+| **Clue / Predict** | Spend Clue to pay card costs of Predict X; at 8 Clue, enter Insight automatically |
+| **Insight** | Spend 4 Clue for 1 Energy; this turn your attacks ignore Block and Weak. Once per turn |
+| **Seance / Spiritcraft** | Spend Spirit to pay Spiritcraft X; at 3 Spirit, play Summoning Edict to enter Seance, where Spiritcraft Barrier and Haunting gains are ×1.5 |
+| **Ancient cards** | Ancient Edict and Reopen the Case synergize with Ancient Tooth and Dusty Tome |
+
+### Content
 
 - **92 playable cards + 6 choice Tokens** (98 localizable models total), **14 relics**, **5 events**, **4 potions**, all with custom art
-- **Mechanics**: Clue & Predict / Insight / Seance & Spiritcraft (Barrier and Haunting gains ×1.5, ×2 with Procession of Ghosts) / Ancient card synergies
-- **Free effects**: free Predict from Contingency Plan/Reopen the Case counts its cost as spent; Contingency Plan's free Spiritcraft counts too, while Reopen the Case and Seance-generated free Spiritcraft do not
-- **v1.2.0**: shorter character intro and 1–2 sentence hover tips; no gameplay changes. See the [release notes](https://github.com/xiaoxiaolvxing/Lumia-MyCharacter/releases/tag/v1.2.0)
 - **Requires**: the `public-beta` branch (tested on v0.115.0) and the latest [BaseLib](https://github.com/Alchyr/BaseLib-StS2) by Alchyr
 - **Install**: subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856047939), or grab the zip from [Releases](https://github.com/xiaoxiaolvxing/Lumia-MyCharacter/releases/latest) and extract it into `mods/MyCharacter/` (the zip contains the `.dll`, `.pck`, and `.json` files; the Download ZIP button on the repo gives you source code, not the mod)
+- **Notes**: free Predict counts as spent; Contingency Plan's free Spiritcraft counts too, while Reopen the Case and Seance-generated free Spiritcraft do not. See [Releases](https://github.com/xiaoxiaolvxing/Lumia-MyCharacter/releases) for full changes.
 - Unofficial fan work, not affiliated with Mega Crit. Art, writing and code were AI-assisted.
