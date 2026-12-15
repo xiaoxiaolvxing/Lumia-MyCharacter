@@ -1,7 +1,7 @@
 <h1 align="center">灵隙侦探：露弥娅 | Lumia, the Spirit Detective</h1>
 
 <p align="center">
-  <img src="MyCharacter/images/card_portraits/big/ancient_edict.png" alt="露弥娅 - 百灵听令先古卡面" width="320">
+  <img src="MyCharacter/images/charui/select_bg/select_char_char_name.png" alt="露弥娅角色立绘" width="340">
 </p>
 
 <p align="center">
